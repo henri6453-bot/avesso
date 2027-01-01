@@ -1,0 +1,361 @@
+{
+ "meta": {
+  "format_version": "4.10",
+  "model_format": "geckolib_model",
+  "box_uv": false
+ },
+ "name": "ancora_de_seda",
+ "model_identifier": "ancora_de_seda",
+ "visible_box": [
+  4,
+  4,
+  1
+ ],
+ "resolution": {
+  "width": 64,
+  "height": 64
+ },
+ "elements": [
+  {
+   "name": "body_0",
+   "type": "cube",
+   "uuid": "3f8d3498-cdbc-5958-90a7-fb9a904b0759",
+   "box_uv": false,
+   "from": [
+    -1.5,
+    1.5,
+    -1.5
+   ],
+   "to": [
+    1.5,
+    4.5,
+    1.5
+   ],
+   "autouv": 0,
+   "color": 0,
+   "origin": [
+    0,
+    3,
+    0
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      3,
+      0,
+      6,
+      3
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      6,
+      0,
+      9,
+      3
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      0,
+      3,
+      3,
+      6
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      3,
+      3,
+      6,
+      6
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      6,
+      3,
+      9,
+      6
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      9,
+      3,
+      12,
+      6
+     ],
+     "texture": 0
+    }
+   }
+  },
+  {
+   "name": "body_1",
+   "type": "cube",
+   "uuid": "03c359e1-57d4-53d4-bca8-aefa3acc42ae",
+   "box_uv": false,
+   "from": [
+    -0.5,
+    2.5,
+    1.0
+   ],
+   "to": [
+    0.5,
+    3.5,
+    5.0
+   ],
+   "autouv": 0,
+   "color": 0,
+   "origin": [
+    0,
+    3,
+    0
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      16,
+      0,
+      17,
+      4
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      17,
+      0,
+      18,
+      4
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      12,
+      4,
+      16,
+      5
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      16,
+      4,
+      17,
+      5
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      17,
+      4,
+      21,
+      5
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      21,
+      4,
+      22,
+      5
+     ],
+     "texture": 0
+    }
+   }
+  },
+  {
+   "name": "body_2",
+   "type": "cube",
+   "uuid": "bcd2321f-f314-5d1b-ac60-100266d0c15c",
+   "box_uv": false,
+   "from": [
+    -1.0,
+    2,
+    -3.4
+   ],
+   "to": [
+    1.0,
+    4,
+    -1.4
+   ],
+   "autouv": 0,
+   "color": 0,
+   "origin": [
+    0,
+    3,
+    0
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      24,
+      0,
+      26,
+      2
+     ],
+     "texture": 0
+    },
+    "down": {
+     "uv": [
+      26,
+      0,
+      28,
+      2
+     ],
+     "texture": 0
+    },
+    "east": {
+     "uv": [
+      22,
+      2,
+      24,
+      4
+     ],
+     "texture": 0
+    },
+    "north": {
+     "uv": [
+      24,
+      2,
+      26,
+      4
+     ],
+     "texture": 0
+    },
+    "west": {
+     "uv": [
+      26,
+      2,
+      28,
+      4
+     ],
+     "texture": 0
+    },
+    "south": {
+     "uv": [
+      28,
+      2,
+      30,
+      4
+     ],
+     "texture": 0
+    }
+   }
+  }
+ ],
+ "outliner": [
+  {
+   "name": "root",
+   "uuid": "f3816a91-e67c-5ff1-9254-9a350ec0465a",
+   "origin": [
+    0,
+    0,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "export": true,
+   "isOpen": false,
+   "visibility": true,
+   "autouv": 0,
+   "children": [
+    {
+     "name": "body",
+     "uuid": "a7f09ccd-313a-5294-85b7-2d5961e9e66a",
+     "origin": [
+      0,
+      3,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0
+     ],
+     "export": true,
+     "isOpen": false,
+     "visibility": true,
+     "autouv": 0,
+     "children": [
+      "3f8d3498-cdbc-5958-90a7-fb9a904b0759",
+      "03c359e1-57d4-53d4-bca8-aefa3acc42ae",
+      "bcd2321f-f314-5d1b-ac60-100266d0c15c"
+     ]
+    }
+   ]
+  }
+ ],
+ "textures": [
+  {
+   "name": "ancora_de_seda.png",
+   "id": "0",
+   "uuid": "0c2506ff-8661-5232-9078-12f6450fdea0",
+   "uv_width": 64,
+   "uv_height": 64,
+   "width": 64,
+   "height": 64,
+   "mode": "bitmap",
+   "render_mode": "default",
+   "saved": false,
+   "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABtklEQVR4nO3SsYsTQRQG8G8m2dmNmk0gq0JCsLMTRLsr7CwsxEqwslHwLxSxCdooKKQJeBBsvEJzyebYzWaXzGSSZ2s4c1coeuL3697M8PEebxR+IJuFQF8GYPH65StorbDZbPDg4WOFPcTn8v7dBxzcu//TN6UX+XKU4vP4E7Isw9Mnj/Zm/Q16p9pugfUCgEKjEcE5BxE5O6EWIcuzvddv3n7ExnsMh0OczOe/3vFvVt+tWgA8xBWw1qLRuASR7ZkBtjhBTetT51/nVtI0RZIkmEwmePb8BWazGY4zL9PpFLdudi/ET6hX+TdZLBaI4xh5egRjDKy1uHvnNoIggFIKq+JYRATWWrSv3thpPGy2EQTBqeDBYIBer4fRaIRut4vDw0MkSYLxeIxOp/PHBjyPWlepLJdLaK0Rt1qwqxXKsoTWGnmeQ0TQ7/dRFAVqtRqMMaiqCkophGGI9XoN7z3iOEaWZQjDEMYYRM3rF2LD56k75+C9R7PZRFWWUErBGAPnHKIoQhAEsNbCOYd2u43wyrV/YjAiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIi+t98B0tLriN1AhWSAAAAAElFTkSuQmCC"
+  }
+ ],
+ "animations": [
+  {
+   "uuid": "7cfd527a-ef5b-585d-8a68-1c3868084eb0",
+   "name": "animation.ancora_de_seda.fly",
+   "loop": "loop",
+   "length": 0.4,
+   "override": false,
+   "snapping": 20,
+   "animators": {
+    "a7f09ccd-313a-5294-85b7-2d5961e9e66a": {
+     "name": "body",
+     "type": "bone",
+     "keyframes": [
+      {
+       "channel": "rotation",
+       "time": 0.0,
+       "uuid": "11b1884b-8d49-5e7f-be6f-5e1af452f155",
+       "interpolation": "linear",
+       "data_points": [
+        {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 0.0
+        }
+       ]
+      },
+      {
+       "channel": "rotation",
+       "time": 0.4,
+       "uuid": "8385ded5-beba-5114-8ee2-7af905272ef9",
+       "interpolation": "linear",
+       "data_points": [
+        {
+         "x": 0.0,
+         "y": 0.0,
+         "z": 360.0
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

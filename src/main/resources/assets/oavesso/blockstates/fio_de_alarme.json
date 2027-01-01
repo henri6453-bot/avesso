@@ -1,0 +1,15 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "oavesso:block/fio_de_alarme",
+   "y": 90
+  },
+  "axis=z": {
+   "model": "oavesso:block/fio_de_alarme"
+  },
+  "axis=y": {
+   "model": "oavesso:block/fio_de_alarme",
+   "x": 90
+  }
+ }
+}

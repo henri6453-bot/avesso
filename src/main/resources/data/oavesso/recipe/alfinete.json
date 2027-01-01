@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "R",
+  "N"
+ ],
+ "key": {
+  "R": {
+   "item": "minecraft:red_dye"
+  },
+  "N": {
+   "item": "minecraft:iron_nugget"
+  }
+ },
+ "result": {
+  "id": "oavesso:alfinete",
+  "count": 4
+ }
+}

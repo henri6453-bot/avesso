@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "oavesso:item/espelho_de_bolso"
+ }
+}

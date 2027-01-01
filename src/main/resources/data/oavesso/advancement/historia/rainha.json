@@ -1,0 +1,32 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:casulo_pulsante"
+  },
+  "title": {
+   "translate": "conquista.oavesso.rainha"
+  },
+  "description": {
+   "translate": "conquista.oavesso.rainha.desc"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type": "oavesso:rainha_das_tracas"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/do_outro_lado"
+}

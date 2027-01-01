@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "facing=up": {
+   "model": "oavesso:block/remendo_verde"
+  },
+  "facing=down": {
+   "model": "oavesso:block/remendo_verde",
+   "x": 180
+  },
+  "facing=north": {
+   "model": "oavesso:block/remendo_verde",
+   "x": 90
+  },
+  "facing=south": {
+   "model": "oavesso:block/remendo_verde",
+   "x": 90,
+   "y": 180
+  },
+  "facing=east": {
+   "model": "oavesso:block/remendo_verde",
+   "x": 90,
+   "y": 90
+  },
+  "facing=west": {
+   "model": "oavesso:block/remendo_verde",
+   "x": 90,
+   "y": 270
+  }
+ }
+}

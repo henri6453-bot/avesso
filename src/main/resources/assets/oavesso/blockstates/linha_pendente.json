@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "end=true": {
+   "model": "oavesso:block/linha_pendente"
+  },
+  "end=false": {
+   "model": "oavesso:block/linha_pendente_meio"
+  }
+ }
+}

@@ -1,0 +1,82 @@
+package br.oavesso.registro;
+
+import br.oavesso.OAvesso;
+import br.oavesso.bloco.*;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.RotatedPillarBlock;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.WebBlock;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.MapColor;
+import net.neoforged.neoforge.registries.DeferredBlock;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+public final class ModBlocks {
+    public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(OAvesso.ID);
+
+    public static final DeferredBlock<Block> RETALHO_AMBAR = BLOCKS.register("retalho_ambar", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> RETALHO_CREME = BLOCKS.register("retalho_creme", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SAND).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> BLOCO_COSTURADO = BLOCKS.register("bloco_costurado", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> ENCHIMENTO = BLOCKS.register("enchimento", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SNOW).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> LA_MAGICA = BLOCKS.register("la_magica", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_BLUE).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> FELTRO_MUSGO = BLOCKS.register("feltro_musgo", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GREEN).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> MAR_DE_BOTOES = BLOCKS.register("mar_de_botoes", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLUE).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> BOTOES_COMPACTADOS = BLOCKS.register("botoes_compactados", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> TABUA_DE_COSTURA = BLOCKS.register("tabua_de_costura", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> ENCHIMENTO_ENCHARCADO = BLOCKS.register("enchimento_encharcado", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> LAMA_DE_PANO = BLOCKS.register("lama_de_pano", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> LAPIDE_DE_TECIDO = BLOCKS.register("lapide_de_tecido", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> TIJOLO_DE_DEDAL = BLOCKS.register("tijolo_de_dedal", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> CASULO_DE_SEDA = BLOCKS.register("casulo_de_seda", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.SNOW).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> ALMOFADA_DE_ALFINETES = BLOCKS.register("almofada_de_alfinetes", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> CAIXA_SURPRESA = BLOCKS.register("caixa_surpresa", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0.8f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<Block> FOLHAGEM_DE_LINHA = BLOCKS.register("folhagem_de_linha", () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GREEN).strength(0.3f).sound(SoundType.GRASS).noOcclusion()));
+    public static final DeferredBlock<RotatedPillarBlock> TRONCO_DE_NOVELO = BLOCKS.register("tronco_de_novelo", () -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GREEN).strength(1.5f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<RotatedPillarBlock> CARRETEL_VERMELHO = BLOCKS.register("carretel_vermelho", () -> new RotatedPillarBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GREEN).strength(1.5f).sound(SoundType.WOOL)));
+    public static final DeferredBlock<FormaBlock> LANTERNA_DE_DEDAL = BLOCKS.register("lanterna_de_dedal", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.0f).sound(SoundType.METAL).noOcclusion().lightLevel(s -> 15), 4,0,4,12,14,12));
+    public static final DeferredBlock<FormaBlock> LANTERNA_DE_DEDAL_APAGADA = BLOCKS.register("lanterna_de_dedal_apagada", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.0f).sound(SoundType.METAL).noOcclusion(), 4,0,4,12,14,12));
+    public static final DeferredBlock<FormaBlock> BOTAO_GIGANTE = BLOCKS.register("botao_gigante", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLUE).strength(1.0f).sound(SoundType.WOOD).noOcclusion(), 0,0,0,16,4,16));
+    public static final DeferredBlock<FormaBlock> AGULHA_GIGANTE = BLOCKS.register("agulha_gigante", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.0f).sound(SoundType.METAL).noOcclusion(), 5,0,5,11,16,11));
+    public static final DeferredBlock<FormaBlock> PONTA_DE_AGULHA = BLOCKS.register("ponta_de_agulha", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.0f).sound(SoundType.METAL).noOcclusion(), 5,0,5,11,16,11));
+    public static final DeferredBlock<FormaBlock> BURACO_DE_AGULHA = BLOCKS.register("buraco_de_agulha", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.0f).sound(SoundType.METAL).noOcclusion(), 5,0,5,11,16,11));
+    public static final DeferredBlock<FormaBlock> ALFINETE_CRAVADO = BLOCKS.register("alfinete_cravado", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.0f).sound(SoundType.METAL).noOcclusion(), 6,0,6,10,16,10));
+    public static final DeferredBlock<FormaBlock> BOTOES_SOLTOS = BLOCKS.register("botoes_soltos", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(1.0f).sound(SoundType.WOOD).noOcclusion().noCollission(), 2,0,2,15,2,14));
+    public static final DeferredBlock<FormaBlock> ABAJUR = BLOCKS.register("abajur", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_ORANGE).strength(1.0f).sound(SoundType.WOOL).noOcclusion().lightLevel(s -> 13), 3,0,3,13,15,13));
+    public static final DeferredBlock<FormaBlock> SINO_DE_ALARME = BLOCKS.register("sino_de_alarme", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.GOLD).strength(1.0f).sound(SoundType.METAL).noOcclusion(), 3,2,3,13,16,13));
+    public static final DeferredBlock<FormaBlock> NO_DE_ANCORAGEM = BLOCKS.register("no_de_ancoragem", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.0f).sound(SoundType.METAL).noOcclusion(), 3,0,3,13,11,13));
+    public static final DeferredBlock<FormaBlock> PONTO_MARCADO = BLOCKS.register("ponto_marcado", () -> new FormaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(1.0f).sound(SoundType.WOOL).noOcclusion().noCollission().lightLevel(s -> 7), 0,0,0,16,1,16));
+    public static final DeferredBlock<WebBlock> TEIA_DE_LINHA = BLOCKS.register("teia_de_linha", () -> new WebBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOL).strength(2.0f).noCollission().noOcclusion()));
+    public static final DeferredBlock<PlantaBlock> FUNGO_DE_ALFINETE = BLOCKS.register("fungo_de_alfinete", () -> new PlantaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(0f).sound(SoundType.GRASS).noCollission().noOcclusion().instabreak().lightLevel(s -> 9)));
+    public static final DeferredBlock<PlantaBlock> FIO_LUMINOSO = BLOCKS.register("fio_luminoso", () -> new PlantaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(0f).sound(SoundType.GRASS).noCollission().noOcclusion().instabreak().lightLevel(s -> 10)));
+    public static final DeferredBlock<PlantaBlock> TUFO_DE_LINHA = BLOCKS.register("tufo_de_linha", () -> new PlantaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(0f).sound(SoundType.GRASS).noCollission().noOcclusion().instabreak()));
+    public static final DeferredBlock<PlantaBlock> ALGODAO = BLOCKS.register("algodao", () -> new PlantaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(0f).sound(SoundType.GRASS).noCollission().noOcclusion().instabreak()));
+    public static final DeferredBlock<FrenteBlock> FIO_SOLTO = BLOCKS.register("fio_solto", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(1.0f).sound(SoundType.WOOL).noOcclusion().noCollission().instabreak(), 1));
+    public static final DeferredBlock<FrenteBlock> FIO_NA_CAMA = BLOCKS.register("fio_na_cama", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(1.0f).sound(SoundType.WOOL).noOcclusion().noCollission().instabreak(), 3));
+    public static final DeferredBlock<FrenteBlock> JANELA_ACESA = BLOCKS.register("janela_acesa", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.GLASS).noOcclusion().lightLevel(s -> 12), 16));
+    public static final DeferredBlock<FrenteBlock> BANCADA_DE_COSTURA = BLOCKS.register("bancada_de_costura", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion(), 16));
+    public static final DeferredBlock<FrenteBlock> MAQUINA_DE_COSTURA = BLOCKS.register("maquina_de_costura", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.METAL).noOcclusion(), 14));
+    public static final DeferredBlock<FrenteBlock> GAVETA_DE_BOTOES = BLOCKS.register("gaveta_de_botoes", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion(), 16));
+    public static final DeferredBlock<FrenteBlock> MANIVELA_DE_CAIXINHA = BLOCKS.register("manivela_de_caixinha", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion(), 12));
+    public static final DeferredBlock<FrenteBlock> ESPELHO_DE_PE = BLOCKS.register("espelho_de_pe", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.GLASS).noOcclusion(), 16));
+    public static final DeferredBlock<FrenteBlock> BAU_DE_BRINQUEDOS = BLOCKS.register("bau_de_brinquedos", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLUE).strength(1.0f).sound(SoundType.WOOD).noOcclusion(), 11));
+    public static final DeferredBlock<SuperficieBlock> COSTURA_RETA = BLOCKS.register("costura_reta", () -> new SuperficieBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0.2f).sound(SoundType.WOOL).noCollission().noOcclusion()));
+    public static final DeferredBlock<SuperficieBlock> COSTURA_CRUZ = BLOCKS.register("costura_cruz", () -> new SuperficieBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0.2f).sound(SoundType.WOOL).noCollission().noOcclusion()));
+    public static final DeferredBlock<SuperficieBlock> COSTURA_ZIGUE_ZAGUE = BLOCKS.register("costura_zigue_zague", () -> new SuperficieBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0.2f).sound(SoundType.WOOL).noCollission().noOcclusion()));
+    public static final DeferredBlock<SuperficieBlock> REMENDO_AMBAR = BLOCKS.register("remendo_ambar", () -> new SuperficieBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0.2f).sound(SoundType.WOOL).noCollission().noOcclusion()));
+    public static final DeferredBlock<SuperficieBlock> REMENDO_VERDE = BLOCKS.register("remendo_verde", () -> new SuperficieBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0.2f).sound(SoundType.WOOL).noCollission().noOcclusion()));
+    public static final DeferredBlock<SuperficieBlock> REMENDO_AZUL = BLOCKS.register("remendo_azul", () -> new SuperficieBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0.2f).sound(SoundType.WOOL).noCollission().noOcclusion()));
+    public static final DeferredBlock<RastroBlock> LINHA_NO_CHAO = BLOCKS.register("linha_no_chao", () -> new RastroBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0f).sound(SoundType.WOOL).noCollission().noOcclusion().instabreak()));
+    public static final DeferredBlock<CordaBlock> FIO_DE_ALARME = BLOCKS.register("fio_de_alarme", () -> new CordaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0f).sound(SoundType.WOOL).noCollission().noOcclusion().instabreak()));
+    public static final DeferredBlock<CordaBlock> CORDA_DE_SEDA = BLOCKS.register("corda_de_seda", () -> new CordaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SNOW).strength(0.4f).sound(SoundType.WOOL).noOcclusion()));
+    public static final DeferredBlock<CordaBlock> FIO_INVISIVEL = BLOCKS.register("fio_invisivel", () -> new CordaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.NONE).strength(0f).sound(SoundType.WOOL).noCollission().noOcclusion().instabreak()));
+    public static final DeferredBlock<PendenteBlock> LINHA_PENDENTE = BLOCKS.register("linha_pendente", () -> new PendenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(0f).sound(SoundType.WOOL).noCollission().noOcclusion().instabreak()));
+    public static final DeferredBlock<RasgoBlock> RASGO_NO_CHAO = BLOCKS.register("rasgo_no_chao", () -> new RasgoBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).strength(0.5f).sound(SoundType.WOOL).noCollission().noOcclusion().randomTicks()));
+    public static final DeferredBlock<BotaoEnigmaBlock> BOTAO_ENIGMA_VERMELHO = BLOCKS.register("botao_enigma_vermelho", () -> new BotaoEnigmaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion()));
+    public static final DeferredBlock<BotaoEnigmaBlock> BOTAO_ENIGMA_AZUL = BLOCKS.register("botao_enigma_azul", () -> new BotaoEnigmaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion()));
+    public static final DeferredBlock<BotaoEnigmaBlock> BOTAO_ENIGMA_VERDE = BLOCKS.register("botao_enigma_verde", () -> new BotaoEnigmaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion()));
+    public static final DeferredBlock<BotaoEnigmaBlock> BOTAO_ENIGMA_AMARELO = BLOCKS.register("botao_enigma_amarelo", () -> new BotaoEnigmaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion()));
+    public static final DeferredBlock<CosturaBlock> COSTURA_PORTAL = BLOCKS.register("costura_portal", () -> new CosturaBlock(BlockBehaviour.Properties.of().strength(-1.0f, 3600000.0f).noCollission().noOcclusion().noLootTable().lightLevel(s -> 9)));
+    public static final DeferredBlock<FormaBlock> FENDA = BLOCKS.register("fenda", () -> new FormaBlock(BlockBehaviour.Properties.of().strength(-1.0f, 3600000.0f).noCollission().noOcclusion().noLootTable().lightLevel(s -> 5), 0, 0, 6, 16, 16, 10));
+
+    private ModBlocks() {}
+}

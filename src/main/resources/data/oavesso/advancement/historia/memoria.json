@@ -1,0 +1,21 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:fiapo"
+  },
+  "title": {
+   "translate": "conquista.oavesso.memoria"
+  },
+  "description": {
+   "translate": "conquista.oavesso.memoria.desc"
+  },
+  "frame": "task",
+  "hidden": true
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "oavesso:historia/noite"
+}

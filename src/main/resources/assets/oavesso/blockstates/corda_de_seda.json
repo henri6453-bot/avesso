@@ -1,0 +1,15 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "oavesso:block/corda_de_seda",
+   "y": 90
+  },
+  "axis=z": {
+   "model": "oavesso:block/corda_de_seda"
+  },
+  "axis=y": {
+   "model": "oavesso:block/corda_de_seda",
+   "x": 90
+  }
+ }
+}

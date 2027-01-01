@@ -1,0 +1,32 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:ovo_marionete"
+  },
+  "title": {
+   "translate": "conquista.oavesso.marionete"
+  },
+  "description": {
+   "translate": "conquista.oavesso.marionete.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type": "oavesso:marionete"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/soldado"
+}

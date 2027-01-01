@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "side": "oavesso:block/fio_vermelho_tex",
+  "end": "oavesso:block/madeira_clara"
+ }
+}

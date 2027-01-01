@@ -1,0 +1,28 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:agulha_enferrujada"
+  },
+  "title": {
+   "translate": "conquista.oavesso.agulha"
+  },
+  "description": {
+   "translate": "conquista.oavesso.agulha.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "oavesso:agulha_enferrujada"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/um_fio_solto"
+}

@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "oavesso:block/manivela_de_caixinha"
+  },
+  "facing=east": {
+   "model": "oavesso:block/manivela_de_caixinha",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "oavesso:block/manivela_de_caixinha",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "oavesso:block/manivela_de_caixinha",
+   "y": 270
+  }
+ }
+}

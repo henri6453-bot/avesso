@@ -1,0 +1,26 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.alfinete_projetil.fly": {
+   "animation_length": 0.3,
+   "bones": {
+    "body": {
+     "rotation": {
+      "0.00": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "0.30": [
+       0.0,
+       0.0,
+       360.0
+      ]
+     }
+    }
+   },
+   "loop": true
+  }
+ },
+ "geckolib_format_version": 2
+}

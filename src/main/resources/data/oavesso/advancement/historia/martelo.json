@@ -1,0 +1,28 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:martelo_de_dedal"
+  },
+  "title": {
+   "translate": "conquista.oavesso.martelo"
+  },
+  "description": {
+   "translate": "conquista.oavesso.martelo.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "oavesso:martelo_de_dedal"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/espada"
+}

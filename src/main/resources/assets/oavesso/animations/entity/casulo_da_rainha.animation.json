@@ -1,0 +1,103 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.casulo_da_rainha.pulse": {
+   "animation_length": 1.6,
+   "bones": {
+    "body": {
+     "scale": {
+      "0.00": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "0.40": [
+       1.06,
+       0.97,
+       1.06
+      ],
+      "0.80": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "1.60": [
+       1.0,
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "cord": {
+     "rotation": {
+      "0.00": [
+       0.0,
+       0.0,
+       3.0
+      ],
+      "0.80": [
+       0.0,
+       0.0,
+       -3.0
+      ],
+      "1.60": [
+       0.0,
+       0.0,
+       3.0
+      ]
+     }
+    }
+   },
+   "loop": true
+  },
+  "animation.casulo_da_rainha.hurt": {
+   "animation_length": 0.4,
+   "bones": {
+    "cord": {
+     "rotation": {
+      "0.00": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "0.15": [
+       10.0,
+       0.0,
+       12.0
+      ],
+      "0.40": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  },
+  "animation.casulo_da_rainha.break": {
+   "animation_length": 1.0,
+   "bones": {
+    "body": {
+     "scale": {
+      "0.00": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "0.50": [
+       1.35,
+       0.8,
+       1.35
+      ],
+      "1.00": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  }
+ },
+ "geckolib_format_version": 2
+}

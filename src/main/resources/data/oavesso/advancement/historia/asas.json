@@ -1,0 +1,28 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:asas_de_retalho"
+  },
+  "title": {
+   "translate": "conquista.oavesso.asas"
+  },
+  "description": {
+   "translate": "conquista.oavesso.asas.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "oavesso:asas_de_retalho"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/rainha"
+}

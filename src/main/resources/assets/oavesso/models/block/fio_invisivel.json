@@ -1,0 +1,78 @@
+{
+ "textures": {
+  "t": "oavesso:block/fio_invisivel_tex",
+  "particle": "oavesso:block/fio_invisivel_tex"
+ },
+ "elements": [
+  {
+   "from": [
+    7.7,
+    7.7,
+    0
+   ],
+   "to": [
+    8.3,
+    8.3,
+    16
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      7.7,
+      7.300000000000001,
+      8.7,
+      8.3
+     ],
+     "texture": "#t"
+    },
+    "south": {
+     "uv": [
+      7.7,
+      7.300000000000001,
+      8.7,
+      8.3
+     ],
+     "texture": "#t"
+    },
+    "east": {
+     "uv": [
+      0,
+      7.300000000000001,
+      16,
+      8.3
+     ],
+     "texture": "#t"
+    },
+    "west": {
+     "uv": [
+      0,
+      7.300000000000001,
+      16,
+      8.3
+     ],
+     "texture": "#t"
+    },
+    "up": {
+     "uv": [
+      7.7,
+      0,
+      8.7,
+      16
+     ],
+     "texture": "#t"
+    },
+    "down": {
+     "uv": [
+      7.7,
+      0,
+      8.7,
+      16
+     ],
+     "texture": "#t"
+    }
+   }
+  }
+ ],
+ "ambientocclusion": false,
+ "render_type": "minecraft:translucent"
+}

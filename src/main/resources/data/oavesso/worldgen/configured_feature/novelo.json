@@ -1,0 +1,38 @@
+{
+ "type": "minecraft:block_column",
+ "config": {
+  "direction": "up",
+  "allowed_placement": {
+   "type": "minecraft:matching_blocks",
+   "blocks": "minecraft:air"
+  },
+  "prioritize_tip": true,
+  "layers": [
+   {
+    "height": {
+     "type": "minecraft:uniform",
+     "min_inclusive": 3,
+     "max_inclusive": 5
+    },
+    "provider": {
+     "type": "minecraft:simple_state_provider",
+     "state": {
+      "Name": "oavesso:tronco_de_novelo",
+      "Properties": {
+       "axis": "y"
+      }
+     }
+    }
+   },
+   {
+    "height": 2,
+    "provider": {
+     "type": "minecraft:simple_state_provider",
+     "state": {
+      "Name": "oavesso:folhagem_de_linha"
+     }
+    }
+   }
+  ]
+ }
+}

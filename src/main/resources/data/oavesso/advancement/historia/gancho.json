@@ -1,0 +1,28 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:carretel_gancho"
+  },
+  "title": {
+   "translate": "conquista.oavesso.gancho"
+  },
+  "description": {
+   "translate": "conquista.oavesso.gancho.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "oavesso:carretel_gancho"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/do_outro_lado"
+}

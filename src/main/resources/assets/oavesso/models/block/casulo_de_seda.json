@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "side": "oavesso:block/casulo_lado",
+  "end": "oavesso:block/casulo_topo"
+ }
+}

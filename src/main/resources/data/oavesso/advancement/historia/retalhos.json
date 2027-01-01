@@ -1,0 +1,37 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:peitoral_retalhos"
+  },
+  "title": {
+   "translate": "conquista.oavesso.retalhos"
+  },
+  "description": {
+   "translate": "conquista.oavesso.retalhos.desc"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "oavesso:capacete_retalhos"
+     },
+     {
+      "items": "oavesso:peitoral_retalhos"
+     },
+     {
+      "items": "oavesso:calca_retalhos"
+     },
+     {
+      "items": "oavesso:botas_retalhos"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/do_outro_lado"
+}

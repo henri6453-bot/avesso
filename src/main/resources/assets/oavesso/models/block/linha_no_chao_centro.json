@@ -1,0 +1,78 @@
+{
+ "textures": {
+  "t": "oavesso:block/linha_vermelha",
+  "n": "oavesso:block/no_tex",
+  "particle": "oavesso:block/linha_vermelha"
+ },
+ "elements": [
+  {
+   "from": [
+    6.5,
+    0,
+    6.5
+   ],
+   "to": [
+    9.5,
+    1.6,
+    9.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.5,
+      14.4,
+      9.5,
+      16
+     ],
+     "texture": "#n"
+    },
+    "south": {
+     "uv": [
+      6.5,
+      14.4,
+      9.5,
+      16
+     ],
+     "texture": "#n"
+    },
+    "east": {
+     "uv": [
+      6.5,
+      14.4,
+      9.5,
+      16
+     ],
+     "texture": "#n"
+    },
+    "west": {
+     "uv": [
+      6.5,
+      14.4,
+      9.5,
+      16
+     ],
+     "texture": "#n"
+    },
+    "up": {
+     "uv": [
+      6.5,
+      6.5,
+      9.5,
+      9.5
+     ],
+     "texture": "#n"
+    },
+    "down": {
+     "uv": [
+      6.5,
+      6.5,
+      9.5,
+      9.5
+     ],
+     "texture": "#n"
+    }
+   }
+  }
+ ],
+ "ambientocclusion": false
+}

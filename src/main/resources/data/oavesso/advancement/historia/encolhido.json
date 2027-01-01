@@ -1,0 +1,28 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:dedal_encolhedor"
+  },
+  "title": {
+   "translate": "conquista.oavesso.encolhido"
+  },
+  "description": {
+   "translate": "conquista.oavesso.encolhido.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "oavesso:dedal_encolhedor"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/do_outro_lado"
+}

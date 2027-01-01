@@ -1,0 +1,11 @@
+{
+ "type": "oavesso:avesso",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "oavesso:avesso",
+  "biome_source": {
+   "type": "minecraft:fixed",
+   "biome": "oavesso:campos_de_retalho"
+  }
+ }
+}

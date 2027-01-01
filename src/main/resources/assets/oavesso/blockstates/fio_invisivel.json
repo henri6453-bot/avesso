@@ -1,0 +1,15 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "oavesso:block/fio_invisivel",
+   "y": 90
+  },
+  "axis=z": {
+   "model": "oavesso:block/fio_invisivel"
+  },
+  "axis=y": {
+   "model": "oavesso:block/fio_invisivel",
+   "x": 90
+  }
+ }
+}

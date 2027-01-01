@@ -1,0 +1,32 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:ovo_traca"
+  },
+  "title": {
+   "translate": "conquista.oavesso.traca"
+  },
+  "description": {
+   "translate": "conquista.oavesso.traca.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type": "oavesso:traca"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/noite"
+}

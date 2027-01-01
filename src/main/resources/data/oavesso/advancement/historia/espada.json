@@ -1,0 +1,28 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:agulha_espada"
+  },
+  "title": {
+   "translate": "conquista.oavesso.espada"
+  },
+  "description": {
+   "translate": "conquista.oavesso.espada.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "oavesso:agulha_espada"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/do_outro_lado"
+}

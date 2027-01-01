@@ -1,0 +1,34 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:fio_mestre_urso"
+  },
+  "title": {
+   "translate": "conquista.oavesso.tres_fios"
+  },
+  "description": {
+   "translate": "conquista.oavesso.tres_fios.desc"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "oavesso:fio_mestre_traca"
+     },
+     {
+      "items": "oavesso:fio_mestre_mola"
+     },
+     {
+      "items": "oavesso:fio_mestre_urso"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/urso_mae"
+}

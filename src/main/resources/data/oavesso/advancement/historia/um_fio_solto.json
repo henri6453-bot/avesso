@@ -1,0 +1,21 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:diario_da_costureira"
+  },
+  "title": {
+   "translate": "conquista.oavesso.um_fio_solto"
+  },
+  "description": {
+   "translate": "conquista.oavesso.um_fio_solto.desc"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "oavesso:historia/ferro"
+}

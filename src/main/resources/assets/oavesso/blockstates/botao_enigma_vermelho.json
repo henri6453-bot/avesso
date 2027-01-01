@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "powered=false": {
+   "model": "oavesso:block/botao_enigma_vermelho"
+  },
+  "powered=true": {
+   "model": "oavesso:block/botao_enigma_vermelho_pressionado"
+  }
+ }
+}

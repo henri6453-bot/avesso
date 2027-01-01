@@ -1,0 +1,24 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:bloco_costurado"
+  },
+  "title": {
+   "translate": "conquista.oavesso.do_outro_lado"
+  },
+  "description": {
+   "translate": "conquista.oavesso.do_outro_lado.desc"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:changed_dimension",
+   "conditions": {
+    "to": "oavesso:avesso"
+   }
+  }
+ },
+ "parent": "oavesso:historia/agulha"
+}

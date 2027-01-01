@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "oavesso:block/gaveta_de_botoes"
+  },
+  "facing=east": {
+   "model": "oavesso:block/gaveta_de_botoes",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "oavesso:block/gaveta_de_botoes",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "oavesso:block/gaveta_de_botoes",
+   "y": 270
+  }
+ }
+}

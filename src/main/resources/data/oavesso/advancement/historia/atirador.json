@@ -1,0 +1,44 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:estilingue_de_botoes"
+  },
+  "title": {
+   "translate": "conquista.oavesso.atirador"
+  },
+  "description": {
+   "translate": "conquista.oavesso.atirador.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "a": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "oavesso:estilingue_de_botoes"
+     }
+    ]
+   }
+  },
+  "b": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "oavesso:arco_de_alfinetes"
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/espada",
+ "requirements": [
+  [
+   "a",
+   "b"
+  ]
+ ]
+}

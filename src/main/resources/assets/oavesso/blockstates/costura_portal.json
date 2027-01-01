@@ -1,0 +1,11 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "oavesso:block/costura_portal"
+  },
+  "axis=z": {
+   "model": "oavesso:block/costura_portal",
+   "y": 90
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "oavesso:block/carretel_vermelho"
+  },
+  "axis=z": {
+   "model": "oavesso:block/carretel_vermelho",
+   "x": 90
+  },
+  "axis=x": {
+   "model": "oavesso:block/carretel_vermelho",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

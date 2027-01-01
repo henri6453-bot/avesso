@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "OY",
+  "YO"
+ ],
+ "key": {
+  "O": {
+   "item": "minecraft:orange_wool"
+  },
+  "Y": {
+   "item": "minecraft:yellow_wool"
+  }
+ },
+ "result": {
+  "id": "oavesso:retalho_ambar",
+  "count": 4
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "has_precipitation": false,
+ "temperature": 0.8,
+ "downfall": 0.0,
+ "effects": {
+  "fog_color": 4861727,
+  "sky_color": 1708064,
+  "water_color": 9067066,
+  "water_fog_color": 2759184,
+  "grass_color": 11569738,
+  "foliage_color": 9071162,
+  "particle": {
+   "options": {
+    "type": "minecraft:white_ash"
+   },
+   "probability": 0.008
+  },
+  "ambient_sound": "oavesso:ambiente.campos",
+  "additions_sound": {
+   "sound": "oavesso:ambiente.rangido",
+   "tick_chance": 0.0015
+  },
+  "music": {
+   "sound": "oavesso:musica.campos",
+   "min_delay": 200,
+   "max_delay": 2400,
+   "replace_current_music": true
+  }
+ },
+ "spawners": {
+  "monster": [
+   {
+    "type": "oavesso:traca",
+    "weight": 20,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "oavesso:urso_descosturado",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 1
+   },
+   {
+    "type": "oavesso:soldado_de_chumbo",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 1
+   }
+  ],
+  "ambient": [
+   {
+    "type": "oavesso:vaga_botao",
+    "weight": 8,
+    "minCount": 1,
+    "maxCount": 3
+   }
+  ]
+ },
+ "spawn_costs": {},
+ "carvers": {},
+ "features": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  [
+   "oavesso:lanterna",
+   "oavesso:alfinete",
+   "oavesso:novelo",
+   "oavesso:carretel",
+   "oavesso:botoes",
+   "oavesso:tufo",
+   "oavesso:algodao"
+  ],
+  []
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "musica.campos": {
+  "sounds": [
+   {
+    "name": "oavesso:musica_campos",
+    "stream": true,
+    "volume": 1.0
+   }
+  ]
+ },
+ "musica.gatilho": {
+  "sounds": [
+   {
+    "name": "oavesso:musica_gatilho",
+    "stream": false,
+    "volume": 1.0
+   }
+  ]
+ },
+ "musica.rainha": {
+  "sounds": [
+   {
+    "name": "oavesso:musica_rainha",
+    "stream": true,
+    "volume": 1.0
+   }
+  ]
+ },
+ "ambiente.campos": {
+  "sounds": [
+   {
+    "name": "oavesso:vento",
+    "stream": false,
+    "volume": 0.35
+   }
+  ]
+ },
+ "ambiente.rangido": {
+  "sounds": [
+   {
+    "name": "oavesso:rangido",
+    "stream": false,
+    "volume": 0.5
+   }
+  ]
+ }
+}

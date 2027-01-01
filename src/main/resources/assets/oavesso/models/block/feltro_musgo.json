@@ -1,0 +1,8 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "oavesso:block/feltro_musgo_topo",
+  "side": "oavesso:block/feltro_musgo_lado",
+  "bottom": "oavesso:block/terra_de_retalho"
+ }
+}

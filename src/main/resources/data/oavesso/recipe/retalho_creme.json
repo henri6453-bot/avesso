@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "BW",
+  "WB"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:brown_wool"
+  },
+  "W": {
+   "item": "minecraft:white_wool"
+  }
+ },
+ "result": {
+  "id": "oavesso:retalho_creme",
+  "count": 4
+ }
+}

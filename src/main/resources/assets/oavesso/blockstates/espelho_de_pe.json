@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "oavesso:block/espelho_de_pe"
+  },
+  "facing=east": {
+   "model": "oavesso:block/espelho_de_pe",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "oavesso:block/espelho_de_pe",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "oavesso:block/espelho_de_pe",
+   "y": 270
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "axis=y": {
+   "model": "oavesso:block/tronco_de_novelo"
+  },
+  "axis=z": {
+   "model": "oavesso:block/tronco_de_novelo",
+   "x": 90
+  },
+  "axis=x": {
+   "model": "oavesso:block/tronco_de_novelo",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

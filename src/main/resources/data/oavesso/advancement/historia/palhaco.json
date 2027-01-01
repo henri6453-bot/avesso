@@ -1,0 +1,32 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:ovo_palhaco_de_mola"
+  },
+  "title": {
+   "translate": "conquista.oavesso.palhaco"
+  },
+  "description": {
+   "translate": "conquista.oavesso.palhaco.desc"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type": "oavesso:palhaco_de_mola"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/rainha"
+}

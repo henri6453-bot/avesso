@@ -1,0 +1,117 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.fios_de_controle.sway": {
+   "animation_length": 2,
+   "bones": {
+    "bar": {
+     "rotation": {
+      "0.00": [
+       0.0,
+       0.0,
+       -6.0
+      ],
+      "0.50": [
+       5.0,
+       0.0,
+       0.0
+      ],
+      "1.00": [
+       0.0,
+       0.0,
+       6.0
+      ],
+      "1.50": [
+       -5.0,
+       0.0,
+       0.0
+      ],
+      "2.00": [
+       0.0,
+       0.0,
+       -6.0
+      ]
+     }
+    }
+   },
+   "loop": true
+  },
+  "animation.fios_de_controle.cut_1": {
+   "animation_length": 0.5,
+   "bones": {
+    "string_1": {
+     "scale": {
+      "0.00": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "0.50": [
+       1.0,
+       0.0,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "animation.fios_de_controle.cut_2": {
+   "animation_length": 0.5,
+   "bones": {
+    "string_2": {
+     "scale": {
+      "0.00": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "0.50": [
+       1.0,
+       0.0,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "animation.fios_de_controle.cut_3": {
+   "animation_length": 0.5,
+   "bones": {
+    "string_3": {
+     "scale": {
+      "0.00": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "0.50": [
+       1.0,
+       0.0,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "animation.fios_de_controle.cut_4": {
+   "animation_length": 0.5,
+   "bones": {
+    "string_4": {
+     "scale": {
+      "0.00": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "0.50": [
+       1.0,
+       0.0,
+       1.0
+      ]
+     }
+    }
+   }
+  }
+ },
+ "geckolib_format_version": 2
+}

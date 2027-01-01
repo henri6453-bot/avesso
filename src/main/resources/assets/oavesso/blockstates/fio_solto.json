@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "oavesso:block/fio_solto"
+  },
+  "facing=east": {
+   "model": "oavesso:block/fio_solto",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "oavesso:block/fio_solto",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "oavesso:block/fio_solto",
+   "y": 270
+  }
+ }
+}

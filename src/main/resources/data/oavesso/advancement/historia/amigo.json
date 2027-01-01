@@ -1,0 +1,21 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:botao_raro"
+  },
+  "title": {
+   "translate": "conquista.oavesso.amigo"
+  },
+  "description": {
+   "translate": "conquista.oavesso.amigo.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "oavesso:historia/do_outro_lado"
+}

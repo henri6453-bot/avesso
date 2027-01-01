@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "KSK",
+  " K ",
+  " K "
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:string"
+  },
+  "K": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "oavesso:estilingue_de_botoes",
+  "count": 1
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:lanterna_de_dedal"
+  },
+  "title": {
+   "translate": "conquista.oavesso.noite"
+  },
+  "description": {
+   "translate": "conquista.oavesso.noite.desc"
+  },
+  "frame": "goal",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "oavesso:historia/do_outro_lado"
+}

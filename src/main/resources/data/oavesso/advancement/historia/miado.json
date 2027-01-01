@@ -1,0 +1,21 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:ovo_gato_de_meia"
+  },
+  "title": {
+   "translate": "conquista.oavesso.miado"
+  },
+  "description": {
+   "translate": "conquista.oavesso.miado.desc"
+  },
+  "frame": "task",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "parent": "oavesso:historia/amigo"
+}

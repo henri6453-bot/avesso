@@ -1,0 +1,33 @@
+{
+ "render_type": "minecraft:translucent",
+ "ambientocclusion": false,
+ "textures": {
+  "t": "oavesso:block/ponto_marcado",
+  "particle": "oavesso:block/ponto_marcado"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0.3,
+    0
+   ],
+   "to": [
+    16,
+    0.3,
+    16
+   ],
+   "faces": {
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " AS",
+  "A S",
+  " AS"
+ ],
+ "key": {
+  "A": {
+   "item": "oavesso:alfinete"
+  },
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "oavesso:arco_de_alfinetes",
+  "count": 1
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.boneco_de_memoria.idle": {
+   "animation_length": 2,
+   "bones": {
+    "body": {
+     "position": {
+      "0.00": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "1.00": [
+       0.0,
+       0.5,
+       0.0
+      ],
+      "2.00": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "head": {
+     "rotation": {
+      "0.00": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "1.00": [
+       2.0,
+       3.0,
+       0.0
+      ],
+      "2.00": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "loop": true
+  },
+  "animation.boneco_de_memoria.walk": {
+   "animation_length": 1.0,
+   "bones": {
+    "body": {
+     "position": {
+      "0.00": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "0.25": [
+       0.0,
+       0.8,
+       0.0
+      ],
+      "0.50": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "0.75": [
+       0.0,
+       0.8,
+       0.0
+      ],
+      "1.00": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "loop": true
+  },
+  "animation.boneco_de_memoria.attack": {
+   "animation_length": 0.6,
+   "bones": {
+    "body": {
+     "rotation": {
+      "0.00": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "0.33": [
+       12.0,
+       0.0,
+       0.0
+      ],
+      "0.60": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  },
+  "animation.boneco_de_memoria.hurt": {
+   "animation_length": 0.4,
+   "bones": {
+    "body": {
+     "rotation": {
+      "0.00": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "0.12": [
+       -14.0,
+       0.0,
+       0.0
+      ],
+      "0.40": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "head": {
+     "rotation": {
+      "0.00": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "0.12": [
+       -18.0,
+       8.0,
+       0.0
+      ],
+      "0.40": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    }
+   }
+  },
+  "animation.boneco_de_memoria.death": {
+   "animation_length": 1.2,
+   "bones": {
+    "root": {
+     "rotation": {
+      "0.00": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "0.50": [
+       0.0,
+       0.0,
+       25.0
+      ],
+      "1.20": [
+       0.0,
+       0.0,
+       90.0
+      ]
+     },
+     "position": {
+      "0.00": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "1.20": [
+       0.0,
+       3.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "loop": "hold_on_last_frame"
+  }
+ },
+ "geckolib_format_version": 2
+}

@@ -1,0 +1,79 @@
+{
+ "multipart": [
+  {
+   "apply": {
+    "model": "oavesso:block/linha_no_chao_centro"
+   }
+  },
+  {
+   "when": {
+    "north": "side|up"
+   },
+   "apply": {
+    "model": "oavesso:block/linha_no_chao_braco"
+   }
+  },
+  {
+   "when": {
+    "north": "up"
+   },
+   "apply": {
+    "model": "oavesso:block/linha_no_chao_subida"
+   }
+  },
+  {
+   "when": {
+    "east": "side|up"
+   },
+   "apply": {
+    "model": "oavesso:block/linha_no_chao_braco",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "east": "up"
+   },
+   "apply": {
+    "model": "oavesso:block/linha_no_chao_subida",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "south": "side|up"
+   },
+   "apply": {
+    "model": "oavesso:block/linha_no_chao_braco",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "south": "up"
+   },
+   "apply": {
+    "model": "oavesso:block/linha_no_chao_subida",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "west": "side|up"
+   },
+   "apply": {
+    "model": "oavesso:block/linha_no_chao_braco",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "west": "up"
+   },
+   "apply": {
+    "model": "oavesso:block/linha_no_chao_subida",
+    "y": 270
+   }
+  }
+ ]
+}

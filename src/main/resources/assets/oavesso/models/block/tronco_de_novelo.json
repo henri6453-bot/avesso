@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "side": "oavesso:block/tronco_de_novelo",
+  "end": "oavesso:block/tronco_de_novelo_topo"
+ }
+}

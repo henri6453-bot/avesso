@@ -1,0 +1,32 @@
+{
+ "display": {
+  "icon": {
+   "id": "oavesso:tesoura_do_destino"
+  },
+  "title": {
+   "translate": "conquista.oavesso.costureira"
+  },
+  "description": {
+   "translate": "conquista.oavesso.costureira.desc"
+  },
+  "frame": "challenge",
+  "hidden": false
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": [
+     {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+       "type": "oavesso:costureira"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "parent": "oavesso:historia/tres_fios"
+}
