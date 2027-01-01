@@ -4,13 +4,11 @@ mod de minecraft vibe coding
 
 Mod de aventura para Minecraft 1.21.1, NeoForge 21.1.x e GeckoLib 4.9.6.
 
-**Atenção:** este código ainda NÃO foi compilado nem testado no jogo. A primeira compilação pode mostrar erros.
+**Situação:** compila, e o carregamento passou em um servidor de testes (dados, blocos, criaturas, terreno e vila). Ainda falta testar jogando: visual, animações, controles e equilíbrio.
 
-## Compilar pelo GitHub
-1. Envie todo o conteúdo desta pasta para o repositório (com o GitHub Desktop), incluindo a pasta oculta `.github`.
-2. Abra a aba **Actions** do repositório e espere "Compilar o mod" terminar.
-3. Deu certo: baixe o arquivo **oavesso-jar** no fim da página da execução e extraia o .jar.
-4. Deu errado: abra o passo "Compilar" e copie as linhas com `error:` para eu corrigir.
+## Onde pegar o .jar
+No branch **resultado** deste repositório está o `oavesso-0.2.0.jar` da última compilação do `main`, junto com o log.
+O branch `teste` é só para verificação automática.
 
 ## Instalar
 Na pasta `mods`: o .jar do Avesso e o GeckoLib. Remova o protótipo antigo (0.1.0).
