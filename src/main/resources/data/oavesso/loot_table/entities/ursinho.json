@@ -12,8 +12,8 @@
        "function": "minecraft:set_count",
        "count": {
         "type": "minecraft:uniform",
-        "min_inclusive": 1,
-        "max_inclusive": 2
+        "min": 1,
+        "max": 2
        }
       }
      ]
