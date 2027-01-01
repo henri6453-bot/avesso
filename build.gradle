@@ -27,6 +27,10 @@ neoForge {
         minecraftVersion = project.parchment_minecraft_version
     }
     runs {
+        gameTestServer {
+            type = "gameTestServer"
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
         client { client() }
         server {
             server()

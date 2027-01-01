@@ -2,14 +2,14 @@ name: Compilar o mod
 
 on:
   push:
-    branches: [main]
+    branches: [teste]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: compilar
+  group: testar
   cancel-in-progress: true
 
 jobs:
@@ -29,21 +29,20 @@ jobs:
           set -o pipefail
           chmod +x gradlew
           ./gradlew build --stacktrace 2>&1 | tee build.log
-      - name: Guardar o .jar
-        uses: actions/upload-artifact@v4
-        with:
-          name: oavesso-jar
-          path: build/libs/*.jar
-      - name: Publicar o resultado no branch "resultado"
+      - name: Servidor de testes
+        run: |
+          set -o pipefail
+          timeout 900 ./gradlew runGameTestServer --stacktrace 2>&1 | tee teste.log
+      - name: Publicar o resultado no branch "resultado-teste"
         if: always()
         run: |
           mkdir -p saida
-          cp build.log saida/ || true
+          cp build.log teste.log saida/ || true
           cp build/libs/*.jar saida/ 2>/dev/null || true
           cd saida
-          git init -q -b resultado
+          git init -q -b resultado-teste
           git config user.name "compilador"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -qm "Commit ${GITHUB_SHA::7}: ${{ steps.compilar.outcome }}"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" resultado
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" resultado-teste
