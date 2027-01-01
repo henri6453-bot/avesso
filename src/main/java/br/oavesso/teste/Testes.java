@@ -68,6 +68,32 @@ public class Testes {
             LOG.error("TESTE vila", e);
             falhas.add("vila: " + e);
         }
+        // terreno do Avesso de verdade, se o servidor de testes tiver a dimensao
+        var avesso = server.getLevel(br.oavesso.mundo.Viagem.AVESSO);
+        LOG.info("TESTE-DIMENSAO presente: {}", avesso != null);
+        if (avesso != null) {
+            try {
+                java.util.Map<String, Integer> blocos = new java.util.TreeMap<>();
+                for (int cx = -6; cx <= 6; cx++) {
+                    for (int cz = -6; cz <= 6; cz++) {
+                        avesso.getChunk(cx, cz);
+                        for (int dx = 0; dx < 16; dx++) {
+                            for (int dz = 0; dz < 16; dz++) {
+                                int x = cx * 16 + dx, z = cz * 16 + dz;
+                                int y = avesso.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, x, z);
+                                var nome = net.minecraft.core.registries.BuiltInRegistries.BLOCK.getKey(avesso.getBlockState(new BlockPos(x, y - 1, z)).getBlock());
+                                blocos.merge(nome.toString(), 1, Integer::sum);
+                            }
+                        }
+                    }
+                }
+                LOG.info("TESTE-TERRENO: {}", blocos);
+                LOG.info("TESTE-VILA em: {}", Vila.garantir(avesso));
+            } catch (Exception e) {
+                LOG.error("TESTE terreno", e);
+                falhas.add("terreno: " + e);
+            }
+        }
         // todas as criaturas, deixadas ativas por alguns segundos
         for (var tipo : ModEntities.ENTITIES.getEntries()) {
             if (tipo == ModEntities.BOTAO_PROJETIL) continue;
