@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "GPG",
+  " G ",
+  " K "
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "P": {
+   "item": "minecraft:glass_pane"
+  },
+  "K": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "oavesso:espelho_de_bolso",
+  "count": 1
+ }
+}

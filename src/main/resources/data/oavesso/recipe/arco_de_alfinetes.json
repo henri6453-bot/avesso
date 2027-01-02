@@ -1,16 +1,22 @@
 {
- "type": "minecraft:crafting_shaped",
+ "type": "oavesso:costura",
  "pattern": [
-  " AS",
-  "A S",
-  " AS"
+  "APL",
+  "ADL",
+  "APL"
  ],
  "key": {
   "A": {
    "item": "oavesso:alfinete"
   },
-  "S": {
-   "item": "minecraft:string"
+  "P": {
+   "item": "minecraft:iron_ingot"
+  },
+  "L": {
+   "item": "oavesso:linha_reforcada"
+  },
+  "D": {
+   "item": "minecraft:diamond"
   }
  },
  "result": {

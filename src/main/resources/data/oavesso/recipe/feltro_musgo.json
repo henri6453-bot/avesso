@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "TM",
+  "MT"
+ ],
+ "key": {
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "M": {
+   "item": "minecraft:moss_block"
+  }
+ },
+ "result": {
+  "id": "oavesso:feltro_musgo",
+  "count": 4
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "R ",
+  " P"
+ ],
+ "key": {
+  "R": {
+   "item": "oavesso:retalho"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "id": "oavesso:botao",
+  "count": 8
+ }
+}

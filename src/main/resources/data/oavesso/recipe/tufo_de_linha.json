@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "S ",
+  "SG"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:string"
+  },
+  "G": {
+   "item": "minecraft:short_grass"
+  }
+ },
+ "result": {
+  "id": "oavesso:tufo_de_linha",
+  "count": 3
+ }
+}

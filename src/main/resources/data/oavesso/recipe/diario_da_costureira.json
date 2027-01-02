@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "TT",
+  "TB"
+ ],
+ "key": {
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "B": {
+   "item": "minecraft:book"
+  }
+ },
+ "result": {
+  "id": "oavesso:diario_da_costureira",
+  "count": 1
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "BB",
+  "BB"
+ ],
+ "key": {
+  "B": {
+   "item": "oavesso:botoes_compactados"
+  }
+ },
+ "result": {
+  "id": "oavesso:mar_de_botoes",
+  "count": 4
+ }
+}

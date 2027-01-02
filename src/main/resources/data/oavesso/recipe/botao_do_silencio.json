@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "BWB",
+  "WLW",
+  "BWB"
+ ],
+ "key": {
+  "B": {
+   "item": "oavesso:botao"
+  },
+  "W": {
+   "item": "minecraft:black_wool"
+  },
+  "L": {
+   "item": "oavesso:linha_reforcada"
+  }
+ },
+ "result": {
+  "id": "oavesso:botao_do_silencio",
+  "count": 1
+ }
+}

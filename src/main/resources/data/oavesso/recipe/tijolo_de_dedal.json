@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "NI",
+  "IN"
+ ],
+ "key": {
+  "N": {
+   "item": "minecraft:iron_nugget"
+  },
+  "I": {
+   "item": "minecraft:stone_bricks"
+  }
+ },
+ "result": {
+  "id": "oavesso:tijolo_de_dedal",
+  "count": 4
+ }
+}

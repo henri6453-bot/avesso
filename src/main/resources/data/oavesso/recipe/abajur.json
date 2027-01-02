@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "TTT",
+  " G ",
+  " K "
+ ],
+ "key": {
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "G": {
+   "item": "minecraft:glowstone_dust"
+  },
+  "K": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "oavesso:abajur",
+  "count": 1
+ }
+}

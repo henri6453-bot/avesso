@@ -1,16 +1,18 @@
 {
- "type": "minecraft:crafting_shapeless",
- "ingredients": [
-  {
+ "type": "oavesso:costura",
+ "pattern": [
+  "  I",
+  " I ",
+  "S  "
+ ],
+ "key": {
+  "I": {
    "item": "minecraft:iron_ingot"
   },
-  {
-   "item": "minecraft:iron_ingot"
-  },
-  {
+  "S": {
    "item": "minecraft:string"
   }
- ],
+ },
  "result": {
   "id": "oavesso:agulha_enferrujada",
   "count": 1

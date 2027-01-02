@@ -1,0 +1,16 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "S",
+  "S"
+ ],
+ "key": {
+  "S": {
+   "item": "oavesso:linha_reforcada"
+  }
+ },
+ "result": {
+  "id": "oavesso:costura_reta",
+  "count": 8
+ }
+}

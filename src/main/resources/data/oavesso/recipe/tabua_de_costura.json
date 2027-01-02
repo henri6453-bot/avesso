@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "PT",
+  "TP"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "T": {
+   "item": "oavesso:retalho"
+  }
+ },
+ "result": {
+  "id": "oavesso:tabua_de_costura",
+  "count": 4
+ }
+}

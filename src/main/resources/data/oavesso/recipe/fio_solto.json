@@ -1,0 +1,15 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "S "
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "oavesso:fio_solto",
+  "count": 2
+ }
+}

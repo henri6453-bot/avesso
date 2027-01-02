@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "BSB",
+  "SLS",
+  "BSB"
+ ],
+ "key": {
+  "B": {
+   "item": "oavesso:botao"
+  },
+  "S": {
+   "item": "minecraft:slime_ball"
+  },
+  "L": {
+   "item": "oavesso:linha_reforcada"
+  }
+ },
+ "result": {
+  "id": "oavesso:botao_do_salto",
+  "count": 1
+ }
+}

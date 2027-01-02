@@ -1,0 +1,20 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "T T",
+  " S ",
+  "T T"
+ ],
+ "key": {
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "oavesso:rasgo_no_chao",
+  "count": 4
+ }
+}

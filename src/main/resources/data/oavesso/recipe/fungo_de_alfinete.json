@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "A",
+  "M"
+ ],
+ "key": {
+  "A": {
+   "item": "oavesso:alfinete"
+  },
+  "M": {
+   "item": "minecraft:red_mushroom"
+  }
+ },
+ "result": {
+  "id": "oavesso:fungo_de_alfinete",
+  "count": 2
+ }
+}

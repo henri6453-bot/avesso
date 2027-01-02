@@ -1,0 +1,20 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "PPP",
+  "PBP",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "B": {
+   "item": "oavesso:botao"
+  }
+ },
+ "result": {
+  "id": "oavesso:gaveta_de_botoes",
+  "count": 1
+ }
+}

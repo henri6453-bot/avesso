@@ -1,0 +1,20 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "KPK",
+  "KPK",
+  "K K"
+ ],
+ "key": {
+  "K": {
+   "item": "minecraft:stick"
+  },
+  "P": {
+   "item": "minecraft:glass_pane"
+  }
+ },
+ "result": {
+  "id": "oavesso:espelho_de_pe",
+  "count": 1
+ }
+}

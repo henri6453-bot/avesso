@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "BGB",
+  "GLG",
+  "BGB"
+ ],
+ "key": {
+  "B": {
+   "item": "oavesso:botao"
+  },
+  "G": {
+   "item": "minecraft:golden_carrot"
+  },
+  "L": {
+   "item": "oavesso:linha_reforcada"
+  }
+ },
+ "result": {
+  "id": "oavesso:botao_da_visao",
+  "count": 1
+ }
+}

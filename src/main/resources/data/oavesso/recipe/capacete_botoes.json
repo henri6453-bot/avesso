@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "MXM",
+  "M M"
+ ],
+ "key": {
+  "M": {
+   "item": "oavesso:botao"
+  },
+  "X": {
+   "item": "minecraft:iron_block"
+  }
+ },
+ "result": {
+  "id": "oavesso:capacete_botoes",
+  "count": 1
+ }
+}

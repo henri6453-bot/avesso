@@ -1,0 +1,18 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "TDT"
+ ],
+ "key": {
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "D": {
+   "item": "minecraft:green_dye"
+  }
+ },
+ "result": {
+  "id": "oavesso:remendo_verde",
+  "count": 4
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "TD",
+  "DT"
+ ],
+ "key": {
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "D": {
+   "item": "minecraft:dirt"
+  }
+ },
+ "result": {
+  "id": "oavesso:bloco_costurado",
+  "count": 4
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "TTT",
+  "TCT",
+  "TTT"
+ ],
+ "key": {
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "C": {
+   "item": "minecraft:chest"
+  }
+ },
+ "result": {
+  "id": "oavesso:bau_de_brinquedos",
+  "count": 1
+ }
+}

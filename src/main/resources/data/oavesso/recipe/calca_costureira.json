@@ -1,0 +1,20 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "MXM",
+  "M M",
+  "M M"
+ ],
+ "key": {
+  "M": {
+   "item": "oavesso:lasca_de_agulha"
+  },
+  "X": {
+   "item": "minecraft:netherite_ingot"
+  }
+ },
+ "result": {
+  "id": "oavesso:calca_costureira",
+  "count": 1
+ }
+}

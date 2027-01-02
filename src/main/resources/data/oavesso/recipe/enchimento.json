@@ -1,0 +1,17 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "W",
+  "W",
+  "W"
+ ],
+ "key": {
+  "W": {
+   "tag": "minecraft:wool"
+  }
+ },
+ "result": {
+  "id": "oavesso:enchimento",
+  "count": 2
+ }
+}

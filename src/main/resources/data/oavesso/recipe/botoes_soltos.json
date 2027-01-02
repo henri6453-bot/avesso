@@ -1,0 +1,15 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "BB"
+ ],
+ "key": {
+  "B": {
+   "item": "oavesso:botao"
+  }
+ },
+ "result": {
+  "id": "oavesso:botoes_soltos",
+  "count": 2
+ }
+}

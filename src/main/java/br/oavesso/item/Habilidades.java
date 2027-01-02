@@ -1,12 +1,12 @@
 package br.oavesso.item;
 
-import br.oavesso.entidade.BotaoProjetil;
+import br.oavesso.entidade.Traca;
+import br.oavesso.registro.ModItems;
 import br.oavesso.entidade.RainhaDasTracas;
 import br.oavesso.mundo.Viagem;
-import br.oavesso.registro.ModBlocks;
 import br.oavesso.registro.ModEntities;
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.Direction;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -15,31 +15,13 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.level.ClipContext;
-import net.minecraft.world.level.block.RotatedPillarBlock;
-import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.phys.BlockHitResult;
-import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 
 public final class Habilidades {
-    /** Carretel-Gancho: puxa o jogador até o bloco na mira (24 blocos). */
-    public static boolean gancho(ServerLevel level, ServerPlayer j, ItemStack s) {
-        Vec3 olho = j.getEyePosition();
-        Vec3 fim = olho.add(j.getViewVector(1.0F).scale(24));
-        BlockHitResult hit = level.clip(new ClipContext(olho, fim, ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, j));
-        if (hit.getType() != HitResult.Type.BLOCK) return false;
-        Vec3 ate = hit.getLocation().subtract(j.position());
-        j.setDeltaMovement(ate.normalize().scale(Math.min(1.8, 0.4 + ate.length() * 0.09)).add(0, 0.25, 0));
-        j.hurtMarked = true;
-        j.resetFallDistance();
-        level.playSound(null, j.blockPosition(), SoundEvents.FISHING_BOBBER_RETRIEVE, SoundSource.PLAYERS, 1.0F, 1.4F);
-        return true;
-    }
-
     /** Cajado de Caixinha: adormece os inimigos próximos. */
     public static boolean cajado(ServerLevel level, ServerPlayer j, ItemStack s) {
         var alvos = level.getEntitiesOfClass(LivingEntity.class, j.getBoundingBox().inflate(16, 6, 16), e -> e instanceof Enemy);
@@ -51,25 +33,12 @@ public final class Habilidades {
         return true;
     }
 
-    public static boolean estilingue(ServerLevel level, ServerPlayer j, ItemStack s) {
-        BotaoProjetil botao = new BotaoProjetil(level, j);
-        botao.shootFromRotation(j, j.getXRot(), j.getYRot(), 0.0F, 1.6F, 1.0F);
-        level.addFreshEntity(botao);
-        level.playSound(null, j.blockPosition(), SoundEvents.SNOWBALL_THROW, SoundSource.PLAYERS, 1.0F, 1.2F);
-        return true;
-    }
-
-    /** Ioiô: atinge tudo em volta. */
-    public static boolean ioio(ServerLevel level, ServerPlayer j, ItemStack s) {
-        for (LivingEntity e : level.getEntitiesOfClass(LivingEntity.class, j.getBoundingBox().inflate(4, 1, 4),
-                v -> v instanceof Enemy)) {
-            e.hurt(level.damageSources().playerAttack(j), 4.0F);
-        }
-        level.playSound(null, j.blockPosition(), SoundEvents.FISHING_BOBBER_THROW, SoundSource.PLAYERS, 1.0F, 1.6F);
-        return true;
-    }
-
     public static boolean lampiao(ServerLevel level, ServerPlayer j, ItemStack s) {
+        if (s.getDamageValue() >= s.getMaxDamage() - 1) {
+            j.displayClientMessage(Component.translatable("mensagem.oavesso.sem_oleo"), true);
+            return false;
+        }
+        if (!j.isCreative()) s.setDamageValue(s.getDamageValue() + 4);
         for (LivingEntity e : level.getEntitiesOfClass(LivingEntity.class, j.getBoundingBox().inflate(20), v -> v != j)) {
             e.addEffect(new MobEffectInstance(MobEffects.GLOWING, 120, 0));
         }
@@ -89,19 +58,37 @@ public final class Habilidades {
         return true;
     }
 
-    /** Linha de Seda: estende uma ponte de corda à frente (até 16 blocos). */
-    public static boolean corda(ServerLevel level, ServerPlayer j, ItemStack s) {
-        Direction frente = j.getDirection();
-        BlockState corda = ModBlocks.CORDA_DE_SEDA.get().defaultBlockState().setValue(RotatedPillarBlock.AXIS, frente.getAxis());
-        BlockPos inicio = j.blockPosition().below();
-        int postas = 0;
-        for (int i = 1; i <= 16; i++) {
-            BlockPos p = inicio.relative(frente, i);
-            if (!level.getBlockState(p).canBeReplaced()) break;
-            level.setBlock(p, corda, 3);
-            postas++;
+    /** Brinquedo: distrai os inimigos próximos. */
+    public static boolean brinquedo(ServerLevel level, ServerPlayer j, ItemStack s) {
+        for (Mob m : level.getEntitiesOfClass(Mob.class, j.getBoundingBox().inflate(14), v -> v instanceof Enemy)) {
+            m.setTarget(null);
+            m.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 120, 3));
         }
-        return postas > 0;
+        level.playSound(null, j.blockPosition(), SoundEvents.NOTE_BLOCK_CHIME.value(), SoundSource.PLAYERS, 1.5F, 1.6F);
+        if (!j.isCreative()) s.shrink(1);
+        return true;
+    }
+
+    /** Isca: atrai as traças para o ponto onde você olha. */
+    public static boolean isca(ServerLevel level, ServerPlayer j, ItemStack s) {
+        Vec3 ponto = j.getEyePosition().add(j.getViewVector(1.0F).scale(10));
+        for (Traca t : level.getEntitiesOfClass(Traca.class, j.getBoundingBox().inflate(24))) {
+            t.setTarget(null);
+            t.getNavigation().moveTo(ponto.x, ponto.y, ponto.z, 1.2);
+            t.addEffect(new MobEffectInstance(MobEffects.GLOWING, 100, 0));
+        }
+        level.sendParticles(ParticleTypes.END_ROD, ponto.x, ponto.y, ponto.z, 40, 0.3, 0.3, 0.3, 0.02);
+        if (!j.isCreative()) s.shrink(1);
+        return true;
+    }
+
+    /** Óleo: reabastece o lampião que estiver na outra mão. */
+    public static boolean oleo(ServerLevel level, ServerPlayer j, ItemStack s) {
+        ItemStack outro = j.getMainHandItem() == s ? j.getOffhandItem() : j.getMainHandItem();
+        if (!outro.is(ModItems.LAMPIAO_DE_RETALHOS.get()) || !outro.isDamaged()) return false;
+        outro.setDamageValue(0);
+        if (!j.isCreative()) s.shrink(1);
+        return true;
     }
 
     private Habilidades() {}

@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "III",
+  "ILI",
+  " K "
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_block"
+  },
+  "L": {
+   "item": "oavesso:linha_reforcada"
+  },
+  "K": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "oavesso:martelo_de_dedal",
+  "count": 1
+ }
+}

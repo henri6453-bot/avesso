@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "M M",
+  "X X"
+ ],
+ "key": {
+  "M": {
+   "item": "oavesso:tronco_de_novelo"
+  },
+  "X": {
+   "item": "oavesso:linha_reforcada"
+  }
+ },
+ "result": {
+  "id": "oavesso:botas_novelo",
+  "count": 1
+ }
+}

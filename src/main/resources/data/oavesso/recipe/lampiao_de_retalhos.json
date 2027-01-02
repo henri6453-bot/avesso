@@ -1,19 +1,19 @@
 {
- "type": "minecraft:crafting_shaped",
+ "type": "oavesso:costura",
  "pattern": [
   " I ",
-  "WTW",
+  "TGT",
   " I "
  ],
  "key": {
   "I": {
    "item": "minecraft:iron_ingot"
   },
-  "W": {
-   "tag": "minecraft:wool"
-  },
   "T": {
-   "item": "minecraft:torch"
+   "item": "oavesso:retalho"
+  },
+  "G": {
+   "item": "minecraft:lantern"
   }
  },
  "result": {

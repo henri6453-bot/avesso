@@ -1,0 +1,16 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "SS",
+  "SS"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:cobblestone_slab"
+  }
+ },
+ "result": {
+  "id": "oavesso:lapide_de_tecido",
+  "count": 2
+ }
+}

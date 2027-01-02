@@ -1,19 +1,19 @@
 {
- "type": "minecraft:crafting_shaped",
+ "type": "oavesso:costura",
  "pattern": [
-  "I I",
-  " S ",
-  " K "
+  "III",
+  " L ",
+  "LKL"
  ],
  "key": {
   "I": {
    "item": "minecraft:iron_ingot"
   },
-  "S": {
-   "item": "minecraft:string"
+  "L": {
+   "item": "oavesso:linha_reforcada"
   },
   "K": {
-   "item": "minecraft:stick"
+   "tag": "minecraft:logs"
   }
  },
  "result": {

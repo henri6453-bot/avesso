@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "MXM",
+  "M M"
+ ],
+ "key": {
+  "M": {
+   "item": "oavesso:enchimento"
+  },
+  "X": {
+   "item": "minecraft:diamond"
+  }
+ },
+ "result": {
+  "id": "oavesso:capacete_enchimento",
+  "count": 1
+ }
+}

@@ -21,6 +21,10 @@ public class Chefe extends Hostil {
         return fase;
     }
 
+    /** A Tesoura do Destino corta a proteção (os chefes a reforçam nas fases finais). */
+    public void cortarProtecao() {
+    }
+
     /** Chamado uma vez ao entrar na fase 2 e na fase 3. */
     protected void aoMudarDeFase(int nova) {
     }

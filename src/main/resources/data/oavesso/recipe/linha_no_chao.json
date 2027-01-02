@@ -1,0 +1,15 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "SSS"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "oavesso:linha_no_chao",
+  "count": 8
+ }
+}

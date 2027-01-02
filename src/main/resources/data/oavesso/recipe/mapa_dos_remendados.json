@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "TPT",
+  "PCP",
+  "TPT"
+ ],
+ "key": {
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "P": {
+   "item": "minecraft:paper"
+  },
+  "C": {
+   "item": "minecraft:compass"
+  }
+ },
+ "result": {
+  "id": "oavesso:mapa_dos_remendados",
+  "count": 1
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "parent": "oavesso:historia/um_fio_solto",
+ "display": {
+  "icon": {
+   "id": "oavesso:bancada_de_costura"
+  },
+  "title": {
+   "translate": "conquista.oavesso.costureiro"
+  },
+  "description": {
+   "translate": "conquista.oavesso.costureiro.desc"
+  },
+  "frame": "task"
+ },
+ "criteria": {
+  "c": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

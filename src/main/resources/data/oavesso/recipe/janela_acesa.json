@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "KGK",
+  "GTG",
+  "KGK"
+ ],
+ "key": {
+  "K": {
+   "item": "minecraft:stick"
+  },
+  "G": {
+   "item": "minecraft:glass_pane"
+  },
+  "T": {
+   "item": "minecraft:torch"
+  }
+ },
+ "result": {
+  "id": "oavesso:janela_acesa",
+  "count": 4
+ }
+}

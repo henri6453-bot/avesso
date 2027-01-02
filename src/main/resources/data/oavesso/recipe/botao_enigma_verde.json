@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "D",
+  "B",
+  "P"
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:green_dye"
+  },
+  "B": {
+   "item": "oavesso:botao"
+  },
+  "P": {
+   "tag": "minecraft:wooden_pressure_plates"
+  }
+ },
+ "result": {
+  "id": "oavesso:botao_enigma_verde",
+  "count": 1
+ }
+}

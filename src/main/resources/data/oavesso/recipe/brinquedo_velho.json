@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  " T ",
+  "BWB",
+  " T "
+ ],
+ "key": {
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "B": {
+   "item": "oavesso:botao"
+  },
+  "W": {
+   "tag": "minecraft:wool"
+  }
+ },
+ "result": {
+  "id": "oavesso:brinquedo_velho",
+  "count": 1
+ }
+}

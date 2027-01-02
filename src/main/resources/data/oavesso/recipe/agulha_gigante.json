@@ -1,0 +1,17 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "I",
+  "I",
+  "I"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  }
+ },
+ "result": {
+  "id": "oavesso:agulha_gigante",
+  "count": 3
+ }
+}

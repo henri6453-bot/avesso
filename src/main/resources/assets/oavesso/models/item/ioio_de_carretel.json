@@ -1010,5 +1010,13 @@
    ]
   }
  },
- "gui_light": "front"
+ "gui_light": "front",
+ "overrides": [
+  {
+   "predicate": {
+    "oavesso:fora": 1
+   },
+   "model": "oavesso:item/ioio_de_carretel_fora"
+  }
+ ]
 }

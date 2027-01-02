@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  " K ",
+  " G ",
+  "GNG"
+ ],
+ "key": {
+  "K": {
+   "item": "minecraft:stick"
+  },
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "N": {
+   "item": "minecraft:iron_nugget"
+  }
+ },
+ "result": {
+  "id": "oavesso:sino_de_alarme",
+  "count": 1
+ }
+}

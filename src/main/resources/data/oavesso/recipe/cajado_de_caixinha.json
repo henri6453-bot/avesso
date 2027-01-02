@@ -1,0 +1,26 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  " AN",
+  " LA",
+  "K  "
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  },
+  "N": {
+   "item": "minecraft:note_block"
+  },
+  "L": {
+   "item": "oavesso:linha_reforcada"
+  },
+  "K": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "oavesso:cajado_de_caixinha",
+  "count": 1
+ }
+}

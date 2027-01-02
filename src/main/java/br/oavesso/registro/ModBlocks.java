@@ -53,7 +53,7 @@ public final class ModBlocks {
     public static final DeferredBlock<FrenteBlock> FIO_SOLTO = BLOCKS.register("fio_solto", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(1.0f).sound(SoundType.WOOL).noOcclusion().noCollission().instabreak(), 1));
     public static final DeferredBlock<FrenteBlock> FIO_NA_CAMA = BLOCKS.register("fio_na_cama", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED).strength(1.0f).sound(SoundType.WOOL).noOcclusion().noCollission().instabreak(), 3));
     public static final DeferredBlock<FrenteBlock> JANELA_ACESA = BLOCKS.register("janela_acesa", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.GLASS).noOcclusion().lightLevel(s -> 12), 16));
-    public static final DeferredBlock<FrenteBlock> BANCADA_DE_COSTURA = BLOCKS.register("bancada_de_costura", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion(), 16));
+    public static final DeferredBlock<BancadaBlock> BANCADA_DE_COSTURA = BLOCKS.register("bancada_de_costura", () -> new BancadaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion()));
     public static final DeferredBlock<FrenteBlock> MAQUINA_DE_COSTURA = BLOCKS.register("maquina_de_costura", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.METAL).noOcclusion(), 14));
     public static final DeferredBlock<FrenteBlock> GAVETA_DE_BOTOES = BLOCKS.register("gaveta_de_botoes", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion(), 16));
     public static final DeferredBlock<FrenteBlock> MANIVELA_DE_CAIXINHA = BLOCKS.register("manivela_de_caixinha", () -> new FrenteBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion(), 12));
@@ -77,6 +77,7 @@ public final class ModBlocks {
     public static final DeferredBlock<BotaoEnigmaBlock> BOTAO_ENIGMA_AMARELO = BLOCKS.register("botao_enigma_amarelo", () -> new BotaoEnigmaBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0f).sound(SoundType.WOOD).noOcclusion()));
     public static final DeferredBlock<CosturaBlock> COSTURA_PORTAL = BLOCKS.register("costura_portal", () -> new CosturaBlock(BlockBehaviour.Properties.of().strength(-1.0f, 3600000.0f).noCollission().noOcclusion().noLootTable().lightLevel(s -> 9)));
     public static final DeferredBlock<FormaBlock> FENDA = BLOCKS.register("fenda", () -> new FormaBlock(BlockBehaviour.Properties.of().strength(-1.0f, 3600000.0f).noCollission().noOcclusion().noLootTable().lightLevel(s -> 5), 0, 0, 6, 16, 16, 10));
+    public static final DeferredBlock<CaminhoBlock> CAMINHO_DE_SEDA = BLOCKS.register("caminho_de_seda", () -> new CaminhoBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SNOW).strength(0f).sound(SoundType.WOOL).noOcclusion().noLootTable()));
 
     private ModBlocks() {}
 }

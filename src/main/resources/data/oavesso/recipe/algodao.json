@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "W",
+  "K"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:white_wool"
+  },
+  "K": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "oavesso:algodao",
+  "count": 3
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "EE",
+  "EB"
+ ],
+ "key": {
+  "E": {
+   "item": "oavesso:enchimento"
+  },
+  "B": {
+   "item": "minecraft:water_bucket"
+  }
+ },
+ "result": {
+  "id": "oavesso:enchimento_encharcado",
+  "count": 3
+ }
+}

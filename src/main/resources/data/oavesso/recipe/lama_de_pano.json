@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "TM",
+  "MT"
+ ],
+ "key": {
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "M": {
+   "item": "minecraft:mud"
+  }
+ },
+ "result": {
+  "id": "oavesso:lama_de_pano",
+  "count": 4
+ }
+}

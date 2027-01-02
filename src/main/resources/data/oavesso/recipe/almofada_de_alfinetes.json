@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  " A ",
+  "TWT",
+  " T "
+ ],
+ "key": {
+  "A": {
+   "item": "oavesso:alfinete"
+  },
+  "T": {
+   "item": "oavesso:retalho"
+  },
+  "W": {
+   "item": "minecraft:red_wool"
+  }
+ },
+ "result": {
+  "id": "oavesso:almofada_de_alfinetes",
+  "count": 1
+ }
+}

@@ -738,5 +738,13 @@
    ]
   }
  },
- "gui_light": "front"
+ "gui_light": "front",
+ "overrides": [
+  {
+   "predicate": {
+    "oavesso:fora": 1
+   },
+   "model": "oavesso:item/carretel_gancho_fora"
+  }
+ ]
 }

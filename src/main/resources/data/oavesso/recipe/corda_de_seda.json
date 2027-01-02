@@ -1,0 +1,17 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "L",
+  "L",
+  "L"
+ ],
+ "key": {
+  "L": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "oavesso:corda_de_seda",
+  "count": 6
+ }
+}

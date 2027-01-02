@@ -1,0 +1,18 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "SGS"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:string"
+  },
+  "G": {
+   "item": "minecraft:glass_pane"
+  }
+ },
+ "result": {
+  "id": "oavesso:fio_invisivel",
+  "count": 6
+ }
+}

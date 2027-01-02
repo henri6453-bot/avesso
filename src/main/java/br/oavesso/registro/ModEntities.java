@@ -43,6 +43,10 @@ public final class ModEntities {
     public static final DeferredHolder<EntityType<?>, EntityType<ACostureira>> COSTUREIRA = reg("costureira", ACostureira::new, MobCategory.MONSTER, 1.8F, 3.6F);
     public static final DeferredHolder<EntityType<?>, EntityType<BotaoProjetil>> BOTAO_PROJETIL = reg("botao_projetil", BotaoProjetil::new, MobCategory.MISC, 0.25F, 0.25F);
 
+    public static final DeferredHolder<EntityType<?>, EntityType<AlfineteProjetil>> ALFINETE_PROJETIL = reg("alfinete_projetil", AlfineteProjetil::new, MobCategory.MISC, 0.5F, 0.5F);
+    public static final DeferredHolder<EntityType<?>, EntityType<Linhada>> LINHADA = ENTITIES.register("linhada", () -> EntityType.Builder.<Linhada>of(Linhada::new, MobCategory.MISC)
+            .sized(0.3F, 0.3F).clientTrackingRange(8).updateInterval(1).build("linhada"));
+
     private static <T extends net.minecraft.world.entity.Entity> DeferredHolder<EntityType<?>, EntityType<T>> reg(
             String nome, EntityType.EntityFactory<T> fabrica, MobCategory categoria, float largura, float altura) {
         return ENTITIES.register(nome, () -> EntityType.Builder.of(fabrica, categoria).sized(largura, altura).clientTrackingRange(10).build(nome));

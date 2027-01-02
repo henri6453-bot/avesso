@@ -1,0 +1,16 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "A",
+  "A"
+ ],
+ "key": {
+  "A": {
+   "item": "oavesso:alfinete"
+  }
+ },
+ "result": {
+  "id": "oavesso:alfinete_cravado",
+  "count": 1
+ }
+}

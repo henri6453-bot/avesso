@@ -1,0 +1,18 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "SNS"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:string"
+  },
+  "N": {
+   "item": "minecraft:gold_nugget"
+  }
+ },
+ "result": {
+  "id": "oavesso:fio_de_alarme",
+  "count": 6
+ }
+}

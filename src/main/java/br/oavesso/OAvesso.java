@@ -16,6 +16,9 @@ public class OAvesso {
         ModEntities.ENTITIES.register(bus);
         ModSounds.SOUNDS.register(bus);
         ModTabs.TABS.register(bus);
+        ModRecipes.TIPOS.register(bus);
+        ModRecipes.SERIALIZADORES.register(bus);
+        ModRecipes.MENUS.register(bus);
         bus.addListener(ModEntities::atributos);
         bus.addListener(ModEntities::nascimentos);
     }

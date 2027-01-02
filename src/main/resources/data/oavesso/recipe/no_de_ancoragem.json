@@ -1,0 +1,19 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "L",
+  "I"
+ ],
+ "key": {
+  "L": {
+   "item": "oavesso:linha_reforcada"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  }
+ },
+ "result": {
+  "id": "oavesso:no_de_ancoragem",
+  "count": 1
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "H",
+  "C",
+  "B"
+ ],
+ "key": {
+  "H": {
+   "item": "minecraft:honeycomb"
+  },
+  "C": {
+   "tag": "minecraft:coals"
+  },
+  "B": {
+   "item": "minecraft:glass_bottle"
+  }
+ },
+ "result": {
+  "id": "oavesso:oleo_de_lampiao",
+  "count": 3
+ }
+}

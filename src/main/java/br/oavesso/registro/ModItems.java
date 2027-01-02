@@ -1,6 +1,7 @@
 package br.oavesso.registro;
 
 import br.oavesso.OAvesso;
+import br.oavesso.entidade.Linhada;
 import br.oavesso.item.*;
 import net.minecraft.world.entity.EquipmentSlotGroup;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
@@ -17,21 +18,21 @@ public final class ModItems {
     public static final DeferredItem<Item> AGULHA_ENFERRUJADA = ITEMS.register("agulha_enferrujada", () -> new AgulhaEnferrujadaItem(new Item.Properties().stacksTo(1)));
     public static final DeferredItem<Item> AGULHA_ESPADA = ITEMS.register("agulha_espada", () -> new AgulhaEspadaItem(Tiers.IRON, new Item.Properties().attributes(SwordItem.createAttributes(Tiers.IRON, 3, -2.2F))));
     public static final DeferredItem<Item> MARTELO_DE_DEDAL = ITEMS.register("martelo_de_dedal", () -> new MarteloItem(Tiers.IRON, new Item.Properties().attributes(SwordItem.createAttributes(Tiers.IRON, 8, -3.2F))));
-    public static final DeferredItem<Item> CHICOTE_DE_LINHA = ITEMS.register("chicote_de_linha", () -> new ChicoteItem(Tiers.IRON, new Item.Properties().attributes(SwordItem.createAttributes(Tiers.IRON, 2, -2.8F))));
-    public static final DeferredItem<Item> TESOURA_DO_DESTINO = ITEMS.register("tesoura_do_destino", () -> new SwordItem(Tiers.NETHERITE, new Item.Properties().attributes(SwordItem.createAttributes(Tiers.NETHERITE, 5, -2.4F))));
-    public static final DeferredItem<Item> ARCO_DE_ALFINETES = ITEMS.register("arco_de_alfinetes", () -> new BowItem(new Item.Properties().durability(384)));
-    public static final DeferredItem<Item> ESTILINGUE_DE_BOTOES = ITEMS.register("estilingue_de_botoes", () -> new HabilidadeItem(new Item.Properties().stacksTo(1), 13, Habilidades::estilingue));
-    public static final DeferredItem<Item> IOIO_DE_CARRETEL = ITEMS.register("ioio_de_carretel", () -> new HabilidadeItem(new Item.Properties().stacksTo(1), 20, Habilidades::ioio));
+    public static final DeferredItem<Item> CHICOTE_DE_LINHA = ITEMS.register("chicote_de_linha", () -> new ChicoteItem(Tiers.IRON, new Item.Properties().attributes(alcance(SwordItem.createAttributes(Tiers.IRON, 2, -2.8F)))));
+    public static final DeferredItem<Item> TESOURA_DO_DESTINO = ITEMS.register("tesoura_do_destino", () -> new TesouraItem(Tiers.NETHERITE, new Item.Properties().attributes(SwordItem.createAttributes(Tiers.NETHERITE, 5, -2.4F))));
+    public static final DeferredItem<Item> ARCO_DE_ALFINETES = ITEMS.register("arco_de_alfinetes", () -> new ArmaDeMunicaoItem(new Item.Properties().durability(465), true));
+    public static final DeferredItem<Item> ESTILINGUE_DE_BOTOES = ITEMS.register("estilingue_de_botoes", () -> new ArmaDeMunicaoItem(new Item.Properties().durability(384), false));
+    public static final DeferredItem<Item> IOIO_DE_CARRETEL = ITEMS.register("ioio_de_carretel", () -> new LancavelItem(new Item.Properties().durability(250), Linhada.IOIO));
     public static final DeferredItem<Item> CAJADO_DE_CAIXINHA = ITEMS.register("cajado_de_caixinha", () -> new HabilidadeItem(new Item.Properties().stacksTo(1), 240, Habilidades::cajado));
-    public static final DeferredItem<Item> CARRETEL_GANCHO = ITEMS.register("carretel_gancho", () -> new HabilidadeItem(new Item.Properties().stacksTo(1), 20, Habilidades::gancho));
-    public static final DeferredItem<Item> LINHA_DE_SEDA = ITEMS.register("linha_de_seda", () -> new HabilidadeItem(new Item.Properties().stacksTo(1), 100, Habilidades::corda));
-    public static final DeferredItem<Item> LAMPIAO_DE_RETALHOS = ITEMS.register("lampiao_de_retalhos", () -> new HabilidadeItem(new Item.Properties().stacksTo(1), 600, Habilidades::lampiao));
+    public static final DeferredItem<Item> CARRETEL_GANCHO = ITEMS.register("carretel_gancho", () -> new LancavelItem(new Item.Properties().durability(300), Linhada.GANCHO));
+    public static final DeferredItem<Item> LINHA_DE_SEDA = ITEMS.register("linha_de_seda", () -> new LinhaSedaItem(new Item.Properties().durability(128)));
+    public static final DeferredItem<Item> LAMPIAO_DE_RETALHOS = ITEMS.register("lampiao_de_retalhos", () -> new HabilidadeItem(new Item.Properties().durability(64), 100, Habilidades::lampiao));
     public static final DeferredItem<Item> CASULO_PULSANTE = ITEMS.register("casulo_pulsante", () -> new HabilidadeItem(new Item.Properties().stacksTo(16), 40, Habilidades::casulo));
     public static final DeferredItem<Item> DIARIO_DA_COSTUREIRA = ITEMS.register("diario_da_costureira", () -> new HabilidadeItem(new Item.Properties().stacksTo(1), 20, DiarioItem::ler));
     public static final DeferredItem<Item> BOTAO_DE_RETORNO = ITEMS.register("botao_de_retorno", () -> new BotaoRetornoItem(new Item.Properties().stacksTo(1)));
     public static final DeferredItem<Item> DEDAL_ENCOLHEDOR = ITEMS.register("dedal_encolhedor", () -> new ItemComDica(new Item.Properties().stacksTo(1).attributes(encolher())));
     public static final DeferredItem<Item> BOTAS_DE_MOLA = ITEMS.register("botas_de_mola", () -> new ArmorItem(ModArmor.BOTOES, ArmorItem.Type.BOOTS, new Item.Properties().durability(ArmorItem.Type.BOOTS.getDurability(20))));
-    public static final DeferredItem<Item> ASAS_DE_RETALHO = ITEMS.register("asas_de_retalho", () -> new ElytraItem(new Item.Properties().durability(432)));
+    public static final DeferredItem<Item> ASAS_DE_RETALHO = ITEMS.register("asas_de_retalho", () -> new AsasItem(new Item.Properties().durability(60)));
     public static final DeferredItem<Item> BOTAO_DA_VISAO = ITEMS.register("botao_da_visao", () -> new ItemComDica(new Item.Properties()));
     public static final DeferredItem<Item> BOTAO_DO_SILENCIO = ITEMS.register("botao_do_silencio", () -> new ItemComDica(new Item.Properties()));
     public static final DeferredItem<Item> BOTAO_DO_SALTO = ITEMS.register("botao_do_salto", () -> new ItemComDica(new Item.Properties()));
@@ -40,10 +41,10 @@ public final class ModItems {
     public static final DeferredItem<Item> FIO_MESTRE_MOLA = ITEMS.register("fio_mestre_mola", () -> new ItemComDica(new Item.Properties()));
     public static final DeferredItem<Item> FIO_MESTRE_URSO = ITEMS.register("fio_mestre_urso", () -> new ItemComDica(new Item.Properties()));
     public static final DeferredItem<Item> ESPELHO_DE_BOLSO = ITEMS.register("espelho_de_bolso", () -> new ItemComDica(new Item.Properties()));
-    public static final DeferredItem<Item> BRINQUEDO_VELHO = ITEMS.register("brinquedo_velho", () -> new ItemComDica(new Item.Properties()));
-    public static final DeferredItem<Item> ISCA_LUMINOSA = ITEMS.register("isca_luminosa", () -> new ItemComDica(new Item.Properties()));
-    public static final DeferredItem<Item> OLEO_DE_LAMPIAO = ITEMS.register("oleo_de_lampiao", () -> new ItemComDica(new Item.Properties()));
-    public static final DeferredItem<Item> ALFINETE = ITEMS.register("alfinete", () -> new ItemComDica(new Item.Properties()));
+    public static final DeferredItem<Item> BRINQUEDO_VELHO = ITEMS.register("brinquedo_velho", () -> new HabilidadeItem(new Item.Properties().stacksTo(16), 100, Habilidades::brinquedo));
+    public static final DeferredItem<Item> ISCA_LUMINOSA = ITEMS.register("isca_luminosa", () -> new HabilidadeItem(new Item.Properties().stacksTo(16), 100, Habilidades::isca));
+    public static final DeferredItem<Item> OLEO_DE_LAMPIAO = ITEMS.register("oleo_de_lampiao", () -> new HabilidadeItem(new Item.Properties().stacksTo(16), 10, Habilidades::oleo));
+    public static final DeferredItem<Item> ALFINETE = ITEMS.register("alfinete", () -> new MunicaoItem(new Item.Properties(), true));
     public static final DeferredItem<Item> FIAPO = ITEMS.register("fiapo", () -> new ItemComDica(new Item.Properties()));
     public static final DeferredItem<Item> MAPA_DOS_REMENDADOS = ITEMS.register("mapa_dos_remendados", () -> new ItemComDica(new Item.Properties()));
     public static final DeferredItem<Item> CAPACETE_RETALHOS = ITEMS.register("capacete_retalhos", () -> new ArmorItem(ModArmor.RETALHOS, ArmorItem.Type.HELMET, new Item.Properties().durability(ArmorItem.Type.HELMET.getDurability(10))));
@@ -147,6 +148,22 @@ public final class ModItems {
     public static final DeferredItem<BlockItem> BLOCO_BOTAO_ENIGMA_AZUL = ITEMS.registerSimpleBlockItem("botao_enigma_azul", ModBlocks.BOTAO_ENIGMA_AZUL);
     public static final DeferredItem<BlockItem> BLOCO_BOTAO_ENIGMA_VERDE = ITEMS.registerSimpleBlockItem("botao_enigma_verde", ModBlocks.BOTAO_ENIGMA_VERDE);
     public static final DeferredItem<BlockItem> BLOCO_BOTAO_ENIGMA_AMARELO = ITEMS.registerSimpleBlockItem("botao_enigma_amarelo", ModBlocks.BOTAO_ENIGMA_AMARELO);
+
+    public static final DeferredItem<Item> BOTAO = ITEMS.register("botao", () -> new MunicaoItem(new Item.Properties(), false));
+    public static final DeferredItem<Item> RETALHO = ITEMS.register("retalho", () -> new ItemComDica(new Item.Properties()));
+    public static final DeferredItem<Item> LINHA_REFORCADA = ITEMS.register("linha_reforcada", () -> new ItemComDica(new Item.Properties()));
+    public static final DeferredItem<Item> CHAVE_DE_CORDA = ITEMS.register("chave_de_corda", () -> new ItemComDica(new Item.Properties()));
+    public static final DeferredItem<Item> LASCA_DE_AGULHA = ITEMS.register("lasca_de_agulha", () -> new ItemComDica(new Item.Properties()));
+    public static final DeferredItem<Item> ULTIMO_FIO = ITEMS.register("ultimo_fio", () -> new ItemComDica(new Item.Properties()));
+    public static final DeferredItem<Item> PONTA_IOIO = ITEMS.register("ponta_ioio", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> PONTA_GANCHO = ITEMS.register("ponta_gancho", () -> new Item(new Item.Properties()));
+    public static final DeferredItem<Item> PONTA_CHICOTE = ITEMS.register("ponta_chicote", () -> new Item(new Item.Properties()));
+
+    /** O chicote alcança 3 blocos a mais. */
+    private static ItemAttributeModifiers alcance(ItemAttributeModifiers base) {
+        return base.withModifierAdded(Attributes.ENTITY_INTERACTION_RANGE,
+                new AttributeModifier(OAvesso.rl("chicote_alcance"), 3.0, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND);
+    }
 
     /** Dedal na outra mão: 25% do tamanho e 70% da velocidade. */
     private static ItemAttributeModifiers encolher() {

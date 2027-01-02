@@ -1,0 +1,17 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  " B ",
+  "BBB",
+  " B "
+ ],
+ "key": {
+  "B": {
+   "item": "oavesso:botoes_compactados"
+  }
+ },
+ "result": {
+  "id": "oavesso:botao_gigante",
+  "count": 1
+ }
+}

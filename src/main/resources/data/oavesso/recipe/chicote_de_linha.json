@@ -1,13 +1,16 @@
 {
- "type": "minecraft:crafting_shaped",
+ "type": "oavesso:costura",
  "pattern": [
-  "SSS",
-  " S ",
-  "K  "
+  "LLL",
+  "C L",
+  "K L"
  ],
  "key": {
-  "S": {
-   "item": "minecraft:string"
+  "L": {
+   "item": "oavesso:linha_reforcada"
+  },
+  "C": {
+   "item": "minecraft:leather"
   },
   "K": {
    "item": "minecraft:stick"

@@ -1,0 +1,20 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "P",
+  "R",
+  "P"
+ ],
+ "key": {
+  "P": {
+   "tag": "minecraft:wooden_slabs"
+  },
+  "R": {
+   "item": "minecraft:red_wool"
+  }
+ },
+ "result": {
+  "id": "oavesso:carretel_vermelho",
+  "count": 2
+ }
+}

@@ -3,16 +3,20 @@ package br.oavesso.cliente;
 import br.oavesso.OAvesso;
 import br.oavesso.registro.ModEntities;
 import br.oavesso.registro.ModItems;
+import br.oavesso.registro.ModRecipes;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.minecraft.client.renderer.item.ItemProperties;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.Item;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 import software.bernie.geckolib.animatable.GeoEntity;
 import software.bernie.geckolib.model.DefaultedEntityGeoModel;
 import software.bernie.geckolib.renderer.GeoEntityRenderer;
@@ -39,6 +43,8 @@ public final class Cliente {
         geo(e, ModEntities.URSO_MAE.get(), "urso_mae");
         geo(e, ModEntities.COSTUREIRA.get(), "costureira");
         e.registerEntityRenderer(ModEntities.BOTAO_PROJETIL.get(), ThrownItemRenderer::new);
+        e.registerEntityRenderer(ModEntities.ALFINETE_PROJETIL.get(), AlfineteRenderer::new);
+        e.registerEntityRenderer(ModEntities.LINHADA.get(), LinhadaRenderer::new);
     }
 
     private static <T extends Entity & GeoEntity> void geo(EntityRenderersEvent.RegisterRenderers e, EntityType<T> tipo, String nome) {
@@ -46,14 +52,33 @@ public final class Cliente {
     }
 
     @SubscribeEvent
+    public static void telas(RegisterMenuScreensEvent e) {
+        e.register(ModRecipes.BANCADA_MENU.get(), BancadaScreen::new);
+    }
+
+    @SubscribeEvent
     public static void preparar(FMLClientSetupEvent e) {
         e.enqueueWork(() -> {
-            ItemProperties.register(ModItems.ARCO_DE_ALFINETES.get(), ResourceLocation.withDefaultNamespace("pull"),
-                    (stack, level, quem, semente) -> quem == null || quem.getUseItem() != stack
-                            ? 0.0F : (stack.getUseDuration(quem) - quem.getUseItemRemainingTicks()) / 20.0F);
-            ItemProperties.register(ModItems.ARCO_DE_ALFINETES.get(), ResourceLocation.withDefaultNamespace("pulling"),
-                    (stack, level, quem, semente) -> quem != null && quem.isUsingItem() && quem.getUseItem() == stack ? 1.0F : 0.0F);
+            puxada(ModItems.ARCO_DE_ALFINETES.get());
+            puxada(ModItems.ESTILINGUE_DE_BOTOES.get());
+            fora(ModItems.IOIO_DE_CARRETEL.get());
+            fora(ModItems.CARRETEL_GANCHO.get());
+            fora(ModItems.CHICOTE_DE_LINHA.get());
         });
+    }
+
+    private static void puxada(Item arma) {
+        ItemProperties.register(arma, ResourceLocation.withDefaultNamespace("pull"),
+                (stack, level, quem, semente) -> quem == null || quem.getUseItem() != stack
+                        ? 0.0F : (stack.getUseDuration(quem) - quem.getUseItemRemainingTicks()) / 20.0F);
+        ItemProperties.register(arma, ResourceLocation.withDefaultNamespace("pulling"),
+                (stack, level, quem, semente) -> quem != null && quem.isUsingItem() && quem.getUseItem() == stack ? 1.0F : 0.0F);
+    }
+
+    /** Enquanto a ponta está lançada, o item aparece sem ela. */
+    private static void fora(Item item) {
+        ItemProperties.register(item, OAvesso.rl("fora"),
+                (stack, level, quem, semente) -> quem instanceof Player p && p.getCooldowns().isOnCooldown(item) ? 1.0F : 0.0F);
     }
 
     private Cliente() {}

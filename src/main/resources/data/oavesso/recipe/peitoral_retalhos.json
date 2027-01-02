@@ -1,16 +1,16 @@
 {
- "type": "minecraft:crafting_shaped",
+ "type": "oavesso:costura",
  "pattern": [
-  "W W",
-  "WSW",
-  "WWW"
+  "M M",
+  "MXM",
+  "MMM"
  ],
  "key": {
-  "W": {
-   "tag": "minecraft:wool"
+  "M": {
+   "item": "oavesso:retalho"
   },
-  "S": {
-   "item": "minecraft:string"
+  "X": {
+   "item": "oavesso:linha_reforcada"
   }
  },
  "result": {

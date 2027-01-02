@@ -1,0 +1,20 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "MXM",
+  "M M",
+  "M M"
+ ],
+ "key": {
+  "M": {
+   "item": "minecraft:iron_block"
+  },
+  "X": {
+   "item": "oavesso:lasca_de_agulha"
+  }
+ },
+ "result": {
+  "id": "oavesso:calca_dedal_de_ferro",
+  "count": 1
+ }
+}

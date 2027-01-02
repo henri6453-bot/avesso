@@ -1,0 +1,20 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "M M",
+  "MXM",
+  "MMM"
+ ],
+ "key": {
+  "M": {
+   "item": "oavesso:tronco_de_novelo"
+  },
+  "X": {
+   "item": "oavesso:linha_reforcada"
+  }
+ },
+ "result": {
+  "id": "oavesso:peitoral_novelo",
+  "count": 1
+ }
+}

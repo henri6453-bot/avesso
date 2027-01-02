@@ -1,16 +1,16 @@
 {
- "type": "minecraft:crafting_shaped",
+ "type": "oavesso:costura",
  "pattern": [
-  "SSS",
-  "SLS",
-  "SSS"
+  "LLL",
+  "LGL",
+  "LLL"
  ],
  "key": {
-  "S": {
-   "item": "minecraft:string"
-  },
   "L": {
-   "item": "minecraft:lantern"
+   "item": "oavesso:linha_reforcada"
+  },
+  "G": {
+   "item": "minecraft:glowstone"
   }
  },
  "result": {

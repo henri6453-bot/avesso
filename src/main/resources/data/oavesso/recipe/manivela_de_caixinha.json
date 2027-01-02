@@ -1,0 +1,25 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  " IK",
+  "PNP"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "K": {
+   "item": "minecraft:stick"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  },
+  "N": {
+   "item": "minecraft:note_block"
+  }
+ },
+ "result": {
+  "id": "oavesso:manivela_de_caixinha",
+  "count": 1
+ }
+}

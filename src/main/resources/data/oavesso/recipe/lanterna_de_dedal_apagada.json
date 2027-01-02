@@ -1,0 +1,23 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "N",
+  "C",
+  "I"
+ ],
+ "key": {
+  "N": {
+   "item": "minecraft:iron_nugget"
+  },
+  "C": {
+   "tag": "minecraft:coals"
+  },
+  "I": {
+   "item": "minecraft:iron_ingot"
+  }
+ },
+ "result": {
+  "id": "oavesso:lanterna_de_dedal_apagada",
+  "count": 2
+ }
+}

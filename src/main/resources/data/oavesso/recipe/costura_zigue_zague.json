@@ -1,0 +1,17 @@
+{
+ "type": "oavesso:costura",
+ "pattern": [
+  "S ",
+  " S",
+  "S "
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:string"
+  }
+ },
+ "result": {
+  "id": "oavesso:costura_zigue_zague",
+  "count": 8
+ }
+}

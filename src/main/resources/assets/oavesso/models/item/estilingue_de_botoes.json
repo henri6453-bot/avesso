@@ -960,5 +960,27 @@
    ]
   }
  },
- "gui_light": "front"
+ "gui_light": "front",
+ "overrides": [
+  {
+   "predicate": {
+    "pulling": 1
+   },
+   "model": "oavesso:item/estilingue_de_botoes_puxando_0"
+  },
+  {
+   "predicate": {
+    "pulling": 1,
+    "pull": 0.65
+   },
+   "model": "oavesso:item/estilingue_de_botoes_puxando_1"
+  },
+  {
+   "predicate": {
+    "pulling": 1,
+    "pull": 0.9
+   },
+   "model": "oavesso:item/estilingue_de_botoes_puxando_2"
+  }
+ ]
 }
